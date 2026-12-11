@@ -1,0 +1,567 @@
+import type { Dictionary } from "@/i18n/types";
+
+export const en: Dictionary = {
+  meta: {
+    title: "KAHFI SN · Custom software in Dakar",
+    description: "KAHFI SN designs and builds custom websites, applications, and platforms in Dakar.",
+    slogan: "We turn your ideas into digital solutions.",
+  },
+  ui: {
+    skip: "Skip to content",
+    menu: "Menu",
+    close: "Close",
+    contact: "Contact",
+    navLabel: "Main navigation",
+    footerNavLabel: "Sitemap",
+    legalNavLabel: "Legal",
+    whatsapp: "WhatsApp",
+    email: "Email",
+    address: "Address",
+    language: "Language",
+    notFoundTitle: "Page not found",
+    notFoundLede: "The link is old, or the address was mistyped.",
+    backHome: "Back to home",
+    whatsappMessage: "Hello KAHFI SN, I would like to talk about a project.",
+    talk: "Talk about this need",
+    sector: "Sector",
+    state: "Status",
+    stack: "Stack",
+    docs: "API documentation",
+    read: "Read",
+    included: "What is included",
+  },
+  nav: [
+    { href: "/services", label: "Services" },
+    { href: "/solutions", label: "Solutions" },
+    { href: "/projets", label: "Projects" },
+    { href: "/formation", label: "Training" },
+    { href: "/a-propos", label: "About" },
+    { href: "/faq", label: "FAQ" },
+  ],
+  legal: [
+    { href: "/mentions-legales", label: "Legal notice" },
+    { href: "/confidentialite", label: "Privacy" },
+  ],
+  home: {
+    heroTitle: "We turn your ideas",
+    heroAccent: "into digital solutions.",
+    heroLede:
+      "Websites, applications, and platforms. Designed and built in Dakar, from the first conversation to launch.",
+    heroAlt: "Interfaces, phones, and circuits connected, in the KAHFI SN palette.",
+    clientsLabel: "What we can show",
+    showcases: [
+      {
+        name: "SDMI",
+        text: "An online catalogue of valves and industrial supplies, with stock in Dakar.",
+        href: "https://sdmi-eta.vercel.app/en",
+        logo: "/images/logo-2.svg",
+        alt: "SDMI, Senegalese distributor of industrial supplies",
+        plate: "teal",
+        sector: "Industrial catalogue",
+        body: "SDMI distributes valves and industrial supplies from Dakar. The site opens the catalogue: valves, piping, flanges, fire protection. You search by family, diameter, pressure, and material, then prepare a quote request.",
+        points: [
+          "Supply families, from valves to flanges",
+          "Search by diameter, pressure, and material",
+          "A quote request from the catalogue",
+          "The site in French and in English",
+        ],
+      },
+      {
+        name: "Forum des territoires",
+        text: "The site of the 3rd edition, in Brussels, 9–12 June 2027.",
+        href: "https://forumdesterritoires.com/",
+        logo: "/images/Logo Forum 1.png",
+        alt: "Forum des territoires",
+        plate: "ink",
+        sector: "Event",
+        body: "The site presents the Forum des territoires, between Africa and Europe. The 2027 edition is in Brussels, from 9 to 12 June. It carries the programme, the four parts of the meeting, and registration.",
+        points: [
+          "Presentation of the 2027 edition",
+          "Conferences, masterclasses, immersion, and the gala",
+          "Registration from the site",
+          "Pages in several languages",
+        ],
+      },
+    ],
+    featuresTitle: "Three ways in, one studio.",
+    featuresLede: "The medium follows the need, not the other way around.",
+    featureAction: "Request this service",
+    featureSlugs: ["sites-web", "applications-mobiles", "logiciels-sur-mesure"],
+    splitLabel: "The studio",
+    splitTitle: "A Dakar team, from scoping to launch.",
+    splitLede:
+      "We write the need, we build the software, and we stay to help it evolve. Design, development, image, and production.",
+    splitAction: "Meet the team",
+    splitAlt: "KAHFI SN studio: a working screen, code, and a conversation around a table.",
+    statsTitle: "Facts, not an invented dashboard.",
+    stats: [
+      { value: "2025", label: "Founded" },
+      { value: "Dakar", label: "Studio" },
+      { value: "2", label: "Projects shown" },
+      { value: "6", label: "People" },
+    ],
+    buildLabel: "The build",
+    buildTitle: "From the first screen to the live service.",
+    buildLede:
+      "Flows, data, APIs, and production. The scope is written before the code, and the documentation stays readable.",
+    buildAction: "See the services",
+    buildAlt: "A sequence of screens, data, and devices linked by a green line.",
+    storiesLabel: "Live",
+    storiesTitle: "Two shipped sites, and the handoff.",
+    storiesLede: "SDMI and Forum des territoires are open. Training happens online.",
+    storyAction: "Open the site",
+    ctaTitle: "Tell us what you need to make work.",
+    ctaLede: "One message is enough: the need, the context, the deadline.",
+  },
+  services: {
+    "sites-web": {
+      title: "Websites",
+      summary: "Marketing and content sites that read well on a phone and are simple to update.",
+      body: "We write the structure and the role of each page first, then the screens, then the integration. The site has to read on a phone without pinching. Copy stays editable: a corrected sentence should not wait for a developer.",
+      imageAlt: "Screens, a tablet, and phones connected, with green interfaces.",
+      points: [
+        "Structure and pages set before integration",
+        "Comfortable reading on a phone",
+        "Copy you can change without going back into the code",
+        "Launch, then a handoff",
+      ],
+    },
+    "applications-web": {
+      title: "Web applications",
+      summary: "Tools in the browser: tracking, records, dashboards.",
+      body: "A web application is for doing the work, not only for presenting it. We start from what people do in a day: open a record, follow a step, find a piece of information. Accounts and permissions follow the real roles.",
+      imageAlt: "A person at a laptop, with dashboards and phones projected above the desk.",
+      points: [
+        "Accounts and permissions by role",
+        "Screens shaped around the day's tasks",
+        "Data kept in one place, rather than scattered files",
+        "A path tried with the people who use it",
+      ],
+    },
+    "applications-mobiles": {
+      title: "Mobile applications",
+      summary: "iOS and Android, when the phone is the right medium.",
+      body: "We choose the phone when the work happens outside, on the move, or away from a computer. Notifications and offline use are included only when they help. If a website is enough, we say so before starting the app.",
+      imageAlt: "Phones, a tablet, and screens connected to a data cloud.",
+      points: [
+        "iOS and Android, when the phone is the right medium",
+        "Field use, including offline when it is needed",
+        "Notifications only when they help",
+        "A website instead of an app, when that is the better fit",
+      ],
+    },
+    "logiciels-sur-mesure": {
+      title: "Custom software",
+      summary: "The program that does not exist in a catalogue.",
+      body: "When no product on the market carries your rules, we write the software. The scope is set before the code: what comes in, what goes out, and what is out of scope. The business rules live in the program, and the documentation stays readable for what comes next.",
+      imageAlt: "Stacked layers of screens, circuits, and data.",
+      points: [
+        "The need written before the code",
+        "Business rules inside the program",
+        "Screens and data shaped around how you work",
+        "Documentation so the software can evolve",
+      ],
+    },
+    "e-commerce": {
+      title: "E-commerce",
+      summary: "Selling online: catalogue, order, payment, tracking.",
+      body: "An online shop is a clear catalogue, a product page, a basket, and an order you can follow. We connect the payments you already have. The checkout stays short, especially on a phone.",
+      imageAlt: "KAHFI SN posters for an online shop: catalogue, orders, payment, and delivery.",
+      points: [
+        "Catalogue and product pages",
+        "Basket and order",
+        "Payment with the methods you already have",
+        "Tracking, and a checkout that reads well on a phone",
+      ],
+    },
+    digitalisation: {
+      title: "Digitisation",
+      summary: "Replacing paper, chat threads, and scattered files.",
+      body: "We start from the current flow: who enters, who approves, and where the information gets lost. Then we replace it with a screen and one place for the records. The team that did the work on paper is the team that checks the new tool.",
+      imageAlt: "A sequence of screens, documents, and servers linked by a green line.",
+      points: [
+        "The current flow described before it is replaced",
+        "Paper and chat threads gathered into one screen",
+        "One place for the information",
+        "A handoff with the teams involved",
+      ],
+    },
+    "intelligence-artificielle": {
+      title: "Artificial intelligence",
+      summary: "A precise use, connected to your data, with a person still in charge.",
+      body: "We do not drop in a general assistant. We pick one gesture: summarise, classify, or draft an answer from your documents. A person keeps the decision. We look at the time actually saved before widening the scope.",
+      imageAlt: "A network of nodes, servers, and lines of code, in green on a dark ground.",
+      points: [
+        "One precise use, not a catch-all tool",
+        "Connected to your documents or your data",
+        "A person keeps the decision",
+        "Time saved observed before the scope grows",
+      ],
+    },
+    automatisation: {
+      title: "Automation",
+      summary: "Chaining repetitive tasks between the tools you already use.",
+      body: "We look for the gestures someone repeats every day between two tools. A trigger starts an action, and a trace remains when the chain fails. Nothing goes live until the failure case is planned.",
+      imageAlt: "A sequence of screens, data, and devices linked by a green line.",
+      points: [
+        "Repetitive tasks identified",
+        "A trigger and an action between your tools",
+        "A trace when the chain fails",
+        "The failure case planned before it goes live",
+      ],
+    },
+    "api-integrations": {
+      title: "APIs and integrations",
+      summary: "Making one piece of software talk to another, with readable documentation.",
+      body: "Two programs that cannot talk force people to copy. We write a contract: what comes in, what goes out, and explicit errors. Access is limited to what is needed, and the documentation has to be readable by someone else.",
+      imageAlt: "A circuit block in the centre, with documents and dashboards linked by bright lines.",
+      points: [
+        "A clear contract: what comes in, what goes out",
+        "Explicit errors",
+        "Access limited to what is needed",
+        "Documentation another developer can read",
+      ],
+    },
+    "cloud-devops": {
+      title: "Cloud and DevOps",
+      summary: "Shipping, watching, and updating without improvising.",
+      body: "Going live does not stop at the first deployment. We separate the trial environment from the one that serves users, we plan backups, and we write how to restart the service. Updates follow the same path, without improvising.",
+      imageAlt: "KAHFI SN posters about maintenance, hosting, and watching a service.",
+      points: [
+        "Separate environments for trying and for serving",
+        "Backups",
+        "A deployment you can repeat",
+        "A note that says how to restart the service",
+      ],
+    },
+    formation: {
+      title: "Training",
+      summary: "48 h included to use the delivered solution. Code4ALL, online, for young people.",
+      body: "Two kinds of training, both online. For a company or a small business that ordered a solution: 48 hours of included sessions after delivery, to learn how to use it. For young people: Code4ALL, low-cost, on digital work, especially web, mobile, cloud, and cybersecurity, and on using artificial intelligence.",
+      imageAlt: "A workshop: one person presenting a diagram to a team around a table.",
+      points: [
+        "48 h included for clients, after delivery",
+        "Learning to use the solution",
+        "Code4ALL, low-cost, for young people",
+        "All of it happens online",
+        "Enough to carry the everyday gestures without us",
+      ],
+    },
+    conseil: {
+      title: "Advice",
+      summary: "Framing a technical decision before development starts.",
+      body: "Before writing code, we read what already exists and set out the options. Each option carries a complexity, a timeline, and an order. The result is a decision you can follow, not a pile of vague recommendations.",
+      imageAlt: "A team around a table, facing a screen of layouts and charts.",
+      points: [
+        "A reading of what already exists",
+        "Options compared, with their complexity",
+        "An order in which to handle them",
+        "Enough to decide before any code is written",
+      ],
+    },
+  },
+  projects: {
+    "taggat-ma": {
+      sector: "Education",
+      status: "Shipped",
+      summary: "An education platform: paths, content, and access.",
+      body: "An education platform built to organise learning paths, content, and access.",
+    },
+    "quzz-plus": {
+      sector: "Web and mobile",
+      status: "In development",
+      summary: "A quiz application, still being built, on the web and on mobile.",
+      body: "The site can be visited. The API documentation is public. The product is still being developed.",
+    },
+  },
+  team: {
+    ad: { role: "Director and technical lead, full-stack web and mobile." },
+    kn: { role: "UI/UX." },
+    bn: { role: "UI/UX." },
+    bd: { role: "Graphic design and video." },
+    aw: { role: "Front-end." },
+    fd: { role: "DevOps and cybersecurity." },
+  },
+  training: {
+    line: "We do not train you",
+    lineRest: "to do what an AI can do, and do better than you.",
+    online: "Online",
+    offersTitle: "Two kinds of training. Not the same audience.",
+    offersLede:
+      "Both happen online. One is included for clients after delivery. The other, Code4ALL, is low-cost, for young people.",
+    see: "See this training",
+    methodTitle: "How Code4ALL goes.",
+    methodLede: "Five steps, online. The level is what the person can show, not a title.",
+    steps: [
+      {
+        title: "The level",
+        text: "Beginner, junior, or mid. We start from what the person can already do in front of a screen.",
+      },
+      {
+        title: "The gesture",
+        text: "We write one skill, not a course catalogue. A gesture you can show at the end.",
+      },
+      {
+        title: "The online session",
+        text: "Web, mobile, cloud, cybersecurity, or another branch of digital work. The assistant is there. The work is to use it, then correct it.",
+      },
+      {
+        title: "The assistant, open",
+        text: "It proposes. You read, you correct, you refuse. We do not teach you to redo what it already does better.",
+      },
+      {
+        title: "The proof",
+        text: "The person explains the choice, then changes the work when the request changes.",
+      },
+    ],
+    client: {
+      kicker: "Companies and small businesses",
+      title: "After delivery",
+      mark: "48 h",
+      markLabel: "included",
+      summary:
+        "For clients who ordered a solution. Once it is delivered, we teach them how to use it. The sessions are included.",
+      body: "This is not a programming course. It is for the company, the small business, or any team that ordered a solution from KAHFI SN. When the solution is delivered, 48 hours of sessions are included, online, so the people who use it know how.",
+      points: [
+        "For clients, after delivery",
+        "48 hours of sessions, included",
+        "Learning to use the solution, not to rewrite it",
+        "Online",
+      ],
+      steps: [
+        {
+          title: "Delivery",
+          text: "The solution is live. Training starts on that tool, not on a separate exercise.",
+        },
+        {
+          title: "48 hours",
+          text: "The sessions are included. They are part of the delivery.",
+        },
+        {
+          title: "Everyday gestures",
+          text: "Screens, permissions, data entry, what the team actually does each day.",
+        },
+        {
+          title: "After that",
+          text: "Everyday use continues without us. A new build is a separate request.",
+        },
+      ],
+    },
+    code4all: {
+      kicker: "Young people",
+      title: "Code4ALL",
+      mark: "Low cost",
+      markLabel: "online",
+      summary:
+        "For young people who want to train in digital work: every branch, especially web, mobile, cloud, and cybersecurity, and how to use artificial intelligence.",
+      body: "Code4ALL is not the client training. It is a program for young people, paid and low-cost, entirely online. It covers digital work, with an emphasis on web and mobile development, cloud, and cybersecurity. Artificial intelligence is a tool there: you learn to use it, not to redo what it already does better.",
+      branches: [
+        "Web and mobile development",
+        "Cloud",
+        "Cybersecurity",
+        "The other branches of digital work",
+        "Using artificial intelligence",
+      ],
+      points: ["For young people", "Low cost", "Every branch of digital work", "Online"],
+    },
+    levelsTitle: "What you need to be able to hold in 2027.",
+    levelsLede:
+      "A model already writes the page, the function, and the test that passes. At these three levels, the work is somewhere else.",
+    alreadyLabel: "What AI already does",
+    skillsLabel: "What you need to be able to hold",
+    proofLabel: "At the end of the session",
+    open: "See this level",
+    ask: "Tell us what you can already do.",
+    askLede: "The level, an example of something you have held, and what you want to be able to do next.",
+    levels: {
+      debutant: {
+        title: "Beginner",
+        audience: "You are starting. You have not yet held a program from one end to the other.",
+        summary: "Read, compare, refuse. Syntax comes later, and the assistant already writes it.",
+        already:
+          "A model writes a page, completes a function, and explains a syntax. Going faster than it at those gestures is not the point.",
+        skills: [
+          {
+            title: "Read",
+            text: "Say what a program does, without rewriting it from memory.",
+          },
+          {
+            title: "State the request",
+            text: "A clear sentence before you ask the assistant. A vague sentence gets a vague answer.",
+          },
+          {
+            title: "Compare",
+            text: "The page on screen against the sentence. What is missing, what is extra.",
+          },
+          {
+            title: "Refuse",
+            text: "The first answer is not right just because it arrived quickly.",
+          },
+          {
+            title: "Keep the trace",
+            text: "See what changed from one version to the next, and be able to go back.",
+          },
+        ],
+        proof:
+          "You open a page the assistant proposed, you show what does not match the request, and you correct it.",
+      },
+      junior: {
+        title: "Junior",
+        audience: "You can already hold a small feature, with help.",
+        summary: "Ship a sound slice, with the case that breaks and the error planned.",
+        already:
+          "A model produces a form, a call, and a test that passes. In 2027, the work is to see what that code does not cover.",
+        skills: [
+          {
+            title: "Cut",
+            text: "A request becomes a slice you can ship, not a whole product at once.",
+          },
+          {
+            title: "Read a diff",
+            text: "Name what can break, before saying it is ready.",
+          },
+          {
+            title: "The case that fails",
+            text: "Write it before the case that passes. A green test does not prove the need is held.",
+          },
+          {
+            title: "The error",
+            text: "A call that fails needs a path: a message, a stop, a trace.",
+          },
+          {
+            title: "The data",
+            text: "Where it lives, and who is allowed to see it.",
+          },
+        ],
+        proof: "You ship a slice. You show the change, the case that fails, and the path when the call fails.",
+      },
+      mid: {
+        title: "Mid",
+        audience: "You hold a feature from end to end, and you are starting to decide.",
+        summary: "Set the boundary, say no, and know how to bring the service back.",
+        already:
+          "A model proposes an architecture, a lot of code, and a reassuring summary. It does not carry the decision, or what goes to production.",
+        skills: [
+          {
+            title: "The boundary",
+            text: "What goes into the program, and what stays out. Write it before adding a screen.",
+          },
+          {
+            title: "The review",
+            text: "Say no to a colleague's code, or to a model's, and say why.",
+          },
+          {
+            title: "Not building",
+            text: "Choose what you will not do, when one request would make two products.",
+          },
+          {
+            title: "Going live",
+            text: "Deploy, see whether the service answers, and know how to restart it.",
+          },
+          {
+            title: "What does not leave",
+            text: "Secrets and people's data do not go into a model.",
+          },
+          {
+            title: "Make them explain",
+            text: "A beginner has understood when they rephrase it. Handing them the answer does not count.",
+          },
+        ],
+        proof:
+          "You explain what stays outside the program, you refuse a change, and you say how to restart the service.",
+      },
+    },
+  },
+  pages: {
+    services: {
+      index: "Services",
+      title: "What we build",
+      lede: "Twelve ways to step in. We only use the ones that match the need.",
+    },
+    solutions: {
+      index: "Solutions",
+      title: "Two fields, already live.",
+      lede: "The SDMI catalogue, in Dakar. The Forum des territoires site, for the 2027 edition.",
+    },
+    projects: {
+      index: "Projects",
+      title: "Two projects, not a gallery",
+      lede: "TAGGAT MA is shipped. QUZZ+ is in development.",
+    },
+    formation: {
+      index: "Training",
+      title: "Two kinds of training, online.",
+      lede: "48 hours included after delivery. Code4ALL, low-cost, for young people.",
+    },
+    about: {
+      index: "About",
+      title: "A team in Dakar",
+      lede: "KAHFI SN designs and builds custom software, then stays for launch and what comes after.",
+    },
+    contact: {
+      index: "Contact",
+      title: "Write to KAHFI SN",
+      lede: "Describe the need, the context, and the deadline. Write by email or on WhatsApp.",
+    },
+    faq: {
+      index: "FAQ",
+      title: "Before the first conversation",
+      lede: "Four questions that come back. The rest is settled while we scope the work.",
+    },
+    mentions: {
+      index: "Legal",
+      title: "Legal notice",
+      lede: "Who publishes this site, and how to reach us.",
+    },
+    privacy: {
+      index: "Legal",
+      title: "Privacy",
+      lede: "What this site does with your messages, and what it does not collect.",
+    },
+    teamTitle: "Team",
+    teamLede: "Design, development, image, and production.",
+  },
+  faq: [
+    {
+      index: "01",
+      question: "Where do you work?",
+      answer: "In Dakar. Conversations and part of the work also happen remotely.",
+    },
+    {
+      index: "02",
+      question: "Which projects can we see?",
+      answer: "TAGGAT MA, an education platform, and QUZZ+, web and mobile, still in development.",
+    },
+    {
+      index: "03",
+      question: "How do we start?",
+      answer: "A message with the need, the context, and the deadline. We come back with a written scope.",
+    },
+    {
+      index: "04",
+      question: "Is training part of the work?",
+      answer:
+        "Yes, and they are two kinds of training, both online. 48 hours included for clients after delivery, to use the solution. Code4ALL, low-cost, for young people.",
+    },
+  ],
+  mentions: [
+    {
+      label: "Publisher",
+      text: "KAHFI SN. Software design and development. Dakar, Senegal.",
+    },
+    { label: "Contact", text: "kahficontact1010@gmail.com · +221 77 298 01 05" },
+    { label: "Publication", text: "Abdou Aziz Diop." },
+    {
+      label: "Hosting",
+      text: "The current public site kahfisn.netlify.app is hosted by Netlify. The host of this version will be confirmed at launch.",
+    },
+  ],
+  privacy: [
+    { label: "Trackers", text: "This site does not use advertising trackers." },
+    {
+      label: "Messages",
+      text: "An email or a WhatsApp message is used to reply to you. We do not sell those exchanges.",
+    },
+    { label: "Form", text: "No form stores data yet." },
+  ],
+};
