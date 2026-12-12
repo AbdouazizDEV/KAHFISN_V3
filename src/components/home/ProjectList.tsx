@@ -1,7 +1,9 @@
-import Link from "next/link";
+import { Button } from "@/components/ui/Button";
 
 export function ProjectList({
   items,
+  read,
+  open,
 }: {
   items: {
     href: string;
@@ -11,37 +13,79 @@ export function ProjectList({
     status: string;
     summary: string;
     stack: readonly string[];
+    logo: string;
+    plate: "teal" | "ink";
+    imageAlt: string;
+    url: string;
   }[];
+  read: string;
+  open: string;
 }) {
   return (
-    <ol className="border-b border-line">
-      {items.map((project) => (
-        <li key={project.href} className="border-t border-line">
-          <Link href={project.href} className="group grid gap-4 py-8 md:grid-cols-12 md:gap-8 md:py-10">
-            <span className="font-mono text-[11px] tracking-[0.14em] text-teal md:col-span-2">
+    <ol className="grid gap-8">
+      {items.map((project, index) => {
+        const plate = (
+          <span
+            className={
+              project.plate === "ink"
+                ? "flex h-52 items-center justify-center bg-ink px-6 md:h-full md:min-h-80"
+                : "flex h-52 items-center justify-center bg-teal px-10 md:h-full md:min-h-80"
+            }
+          >
+            <img
+              src={project.logo}
+              alt={project.imageAlt}
+              className={
+                project.plate === "ink"
+                  ? "h-auto w-full max-w-md object-contain"
+                  : "h-16 w-full max-w-lg object-contain"
+              }
+            />
+          </span>
+        );
+        const copy = (
+          <div className="flex flex-col p-6 md:p-10">
+            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-teal">
               {project.index}
-            </span>
-            <span className="md:col-span-6">
-              <span className="block font-display text-[clamp(2rem,4vw,3.25rem)] font-extrabold leading-none tracking-[-0.04em] group-hover:text-teal">
-                {project.title}
-              </span>
-              <span className="mt-3 block text-sm text-muted">
-                {project.sector}
-                <span className="px-2 text-line">/</span>
-                {project.status}
-              </span>
-            </span>
-            <span className="md:col-span-4">
-              <span className="block text-pretty text-muted">{project.summary}</span>
-              {project.stack.length > 0 ? (
-                <span className="mt-4 block font-mono text-[11px] leading-5 tracking-wide text-teal">
-                  {project.stack.join(" · ")}
-                </span>
-              ) : null}
-            </span>
-          </Link>
-        </li>
-      ))}
+              <span className="text-muted"> · {project.status}</span>
+            </p>
+            <h2 className="mt-4 font-display text-[clamp(2rem,4vw,3.2rem)] font-extrabold leading-none tracking-[-0.04em]">
+              {project.title}
+            </h2>
+            <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.14em] text-muted">{project.sector}</p>
+            <p className="mt-4 text-pretty text-muted">{project.summary}</p>
+            {project.stack.length > 0 ? (
+              <p className="mt-6 font-mono text-[11px] leading-5 tracking-wide text-teal">{project.stack.join(" · ")}</p>
+            ) : null}
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Button href={project.href} variant="accent">
+                {read}
+              </Button>
+              <Button href={project.url} variant="line">
+                {open}
+              </Button>
+            </div>
+          </div>
+        );
+
+        return (
+          <li key={project.href}>
+            <article className="grid overflow-hidden border border-line bg-white lg:grid-cols-2">
+              {index % 2 === 0 ? (
+                <>
+                  {plate}
+                  {copy}
+                </>
+              ) : (
+                <>
+                  <div className="lg:order-2">{plate}</div>
+                  <div className="lg:order-1">{copy}</div>
+                </>
+              )}
+            </article>
+          </li>
+        );
+      })}
     </ol>
   );
 }

@@ -61,6 +61,7 @@ export type Dictionary = {
     heroAlt: string;
     clientsLabel: string;
     showcases: {
+      slug: ProjectSlug;
       name: string;
       text: string;
       href: string;
@@ -124,6 +125,9 @@ export type Dictionary = {
       body: string;
       branches: string[];
       points: string[];
+      languagesLabel: string;
+      frameworksLabel: string;
+      devopsLabel: string;
     };
     levelsTitle: string;
     levelsLede: string;
@@ -135,22 +139,49 @@ export type Dictionary = {
     askLede: string;
     levels: Record<TrainingSlug, TrainingLevelCopy>;
   };
-  projects: Record<ProjectSlug, Omit<CopyBlock, "title"> & { sector: string; status: string }>;
+  projects: Record<ProjectSlug, { status: string }>;
   team: Record<TeamId, { role: string }>;
   pages: {
     services: PageCopy;
     solutions: PageCopy;
     projects: PageCopy;
     formation: PageCopy;
-    about: PageCopy;
-    contact: PageCopy;
+    about: PageCopy & {
+      body: string;
+      remote: string;
+      crafts: { title: string; text: string }[];
+    };
+    contact: PageCopy & {
+      form: {
+        name: string;
+        email: string;
+        need: string;
+        context: string;
+        deadline: string;
+        namePlaceholder: string;
+        emailPlaceholder: string;
+        needPlaceholder: string;
+        contextPlaceholder: string;
+        deadlinePlaceholder: string;
+        sendMail: string;
+        sendWhatsapp: string;
+        note: string;
+        missing: string;
+        invalidEmail: string;
+        openedMail: string;
+        openedWhatsapp: string;
+      };
+    };
     faq: PageCopy;
     mentions: PageCopy;
     privacy: PageCopy;
     teamTitle: string;
     teamLede: string;
   };
-  faq: { index: string; question: string; answer: string }[];
+  faq: {
+    label: string;
+    items: { index: string; question: string; answer: string }[];
+  }[];
   mentions: { label: string; text: string }[];
   privacy: { label: string; text: string }[];
 };

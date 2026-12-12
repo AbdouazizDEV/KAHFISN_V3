@@ -8,12 +8,12 @@ export const team: Person[] = [
   {
     initials: "AD",
     name: "Abdou Aziz Diop",
-    role: "Directeur et responsable technique, full stack web et mobile.",
+    role: "Directeur | Responsable Technique | Développeur Full stack web et mobile.",
   },
   {
     initials: "KN",
     name: "Khalifa Babacar Ngirane",
-    role: "UI/UX.",
+    role: "Product designer, UI/UX.",
   },
   {
     initials: "BN",
@@ -21,18 +21,28 @@ export const team: Person[] = [
     role: "UI/UX.",
   },
   {
-    initials: "BD",
-    name: "Babacar Diaw",
-    role: "Graphisme et vidéo.",
+    initials: "MN",
+    name: "Mouhamad Ndour",
+    role: "Développeur full stack, IoT, DevOps, cloud.",
   },
   {
     initials: "AW",
     name: "Awa Ndione Wade",
-    role: "Front-end.",
+    role: "Développeuse front-end, intégratrice de solutions web.",
   },
   {
     initials: "FD",
     name: "Fatou Bintou Diallo",
-    role: "DevOps et cybersécurité.",
+    role: "Ingénieure réseaux et télécommunications, DevOps, cloud, DevSecOps, cybersécurité.",
+  },
+  {
+    initials: "AN",
+    name: "Astou Ndoye Dia",
+    role: "Community manager, account manager.",
+  },
+  {
+    initials: "KT",
+    name: "Khadiata Thiam",
+    role: "Développeuse web, product owner.",
   },
 ];

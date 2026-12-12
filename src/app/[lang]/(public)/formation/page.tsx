@@ -39,16 +39,27 @@ export default async function FormationPage({ params }: PageProps<"/[lang]/forma
 
   return (
     <>
-      <section className="border-b border-ink bg-ink text-paper">
-        <Container className="py-20 md:py-28">
-          <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-green">
-            {page.index}
-            <span className="text-paper-muted"> · {training.online}</span>
-          </p>
-          <h1 className="mt-5 max-w-4xl font-display text-[clamp(2.5rem,5vw,4.6rem)] font-extrabold leading-[0.92] tracking-[-0.045em] text-paper">
-            {page.title}
-          </h1>
-          <p className="mt-6 max-w-xl text-pretty text-lg text-paper-muted">{training.offersLede}</p>
+      <section className="relative isolate min-h-[32rem] overflow-hidden border-b border-ink bg-ink text-paper md:min-h-[38rem]">
+        <img
+          src="/images/IMG3.jpeg"
+          alt=""
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[72%_center]"
+        />
+        <div
+          className="absolute inset-0 bg-[linear-gradient(90deg,rgb(11_15_12/0.88)_0%,rgb(11_15_12/0.55)_36%,rgb(11_15_12/0.18)_62%,transparent_78%)]"
+          aria-hidden="true"
+        />
+        <Container className="relative flex min-h-[32rem] items-center py-20 md:min-h-[38rem] md:py-28">
+          <div className="max-w-xl">
+            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-green">
+              {page.index}
+              <span className="text-paper-muted"> · {training.online}</span>
+            </p>
+            <h1 className="mt-5 max-w-4xl font-display text-[clamp(2.5rem,5vw,4.6rem)] font-extrabold leading-[0.92] tracking-[-0.045em] text-paper">
+              {page.title}
+            </h1>
+            <p className="mt-6 max-w-xl text-pretty text-lg text-paper-muted">{training.offersLede}</p>
+          </div>
         </Container>
       </section>
 

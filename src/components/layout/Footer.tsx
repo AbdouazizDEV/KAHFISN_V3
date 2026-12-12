@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
+import { ContactChannels } from "@/components/ui/ContactChannels";
 import { Logo } from "@/components/ui/Logo";
 import type { Locale } from "@/i18n/config";
 
@@ -52,26 +53,16 @@ export function Footer({
           </ul>
         </nav>
         <div className="md:col-span-5">
-          <ul className="space-y-2 text-sm">
-            <li>
-              <a href={emailHref} className="break-all hover:text-green">
-                <span className="sr-only">{labels.email} </span>
-                {email}
-              </a>
-            </li>
-            <li>
-              <a href={phoneHref} className="hover:text-green" target="_blank" rel="noopener noreferrer">
-                {labels.whatsapp} {phone}
-              </a>
-            </li>
-            {socials.map((social) => (
-              <li key={social.href}>
-                <a href={social.href} className="hover:text-green" target="_blank" rel="noopener noreferrer">
-                  {social.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+          <ContactChannels
+            emailLabel={labels.email}
+            email={email}
+            emailHref={emailHref}
+            whatsappLabel={labels.whatsapp}
+            phone={phone}
+            whatsappHref={phoneHref}
+            linkedinLabel={socials[0]?.label ?? "LinkedIn"}
+            linkedinHref={socials[0]?.href ?? "https://www.linkedin.com/company/kahfisn"}
+          />
         </div>
       </Container>
       <Container className="flex flex-col gap-4 border-t border-ink-line py-6 sm:flex-row sm:items-center sm:justify-between">

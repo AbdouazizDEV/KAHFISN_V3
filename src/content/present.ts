@@ -37,30 +37,38 @@ export type PresentedProject = {
   index: string;
   title: string;
   href: string;
-  image: string;
+  logo: string;
+  plate: "teal" | "ink";
   stack: readonly string[];
   sector: string;
   status: string;
   summary: string;
   body: string;
-  url?: string;
-  docsUrl?: string;
+  points: string[];
+  imageAlt: string;
+  url: string;
 };
 
 export function presentProjects(locale: Locale): PresentedProject[] {
   const dict = getDictionary(locale);
   return projectCatalog.map((project) => {
-    const links = project as { url?: string; docsUrl?: string };
+    const copy = dict.home.showcases.find((item) => item.slug === project.slug);
+    if (!copy) throw new Error(`Projet sans fiche : ${project.slug}`);
     return {
       slug: project.slug,
       index: project.index,
       stack: project.stack,
-      image: project.image,
+      logo: copy.logo,
+      plate: copy.plate,
       href: localizePath(locale, `/projets/${project.slug}`),
-      title: project.slug === "taggat-ma" ? "TAGGAT MA" : "QUZZ+",
-      url: links.url,
-      docsUrl: links.docsUrl,
-      ...dict.projects[project.slug],
+      title: copy.name,
+      url: copy.href,
+      sector: copy.sector,
+      status: dict.projects[project.slug].status,
+      summary: copy.text,
+      body: copy.body,
+      points: copy.points,
+      imageAlt: copy.alt,
     };
   });
 }

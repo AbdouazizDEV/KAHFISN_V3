@@ -52,6 +52,7 @@ export const fr: Dictionary = {
     clientsLabel: "Ce que l'on peut montrer",
     showcases: [
       {
+        slug: "sdmi",
         name: "SDMI",
         text: "Catalogue en ligne de robinetterie et de fournitures industrielles, avec stock à Dakar.",
         href: "https://sdmi-eta.vercel.app/fr",
@@ -68,6 +69,7 @@ export const fr: Dictionary = {
         ],
       },
       {
+        slug: "forum-des-territoires",
         name: "Forum des territoires",
         text: "Le site de la 3e édition, à Bruxelles, du 9 au 12 juin 2027.",
         href: "https://forumdesterritoires.com/",
@@ -99,7 +101,7 @@ export const fr: Dictionary = {
       { value: "2025", label: "Création" },
       { value: "Dakar", label: "Atelier" },
       { value: "2", label: "Projets montrés" },
-      { value: "6", label: "Personnes" },
+      { value: "8", label: "Personnes" },
     ],
     buildLabel: "La construction",
     buildTitle: "Du premier écran au service en ligne.",
@@ -239,12 +241,12 @@ export const fr: Dictionary = {
     formation: {
       title: "Formation",
       summary: "48 h offertes pour utiliser la solution livrée. Code4ALL, en ligne, pour les jeunes.",
-      body: "Deux formations, toutes les deux en ligne. Pour une entreprise ou une PME qui a commandé une solution : 48 heures de séances offertes après la livraison, pour apprendre à l'utiliser. Pour les jeunes : Code4ALL, à bas prix, sur le numérique, surtout le web, le mobile, le cloud et la cybersécurité, et pour utiliser l'intelligence artificielle.",
+      body: "Deux formations, toutes les deux en ligne. Pour une entreprise ou une PME qui a commandé une solution : 48 heures de séances offertes après la livraison, pour apprendre à l'utiliser. Pour les jeunes : Code4ALL, Academy KahfiSN, sur le numérique, surtout le web, le mobile, le cloud et la cybersécurité, et pour utiliser l'intelligence artificielle.",
       imageAlt: "Atelier : une personne présente un schéma à une équipe autour d'une table.",
       points: [
         "48 h offertes aux clients, après la livraison",
         "Apprendre à utiliser la solution",
-        "Code4ALL, à bas prix, pour les jeunes",
+        "Code4ALL, Academy KahfiSN, pour les jeunes",
         "Tout se fait en ligne",
         "De quoi continuer les gestes courants sans nous",
       ],
@@ -263,26 +265,18 @@ export const fr: Dictionary = {
     },
   },
   projects: {
-    "taggat-ma": {
-      sector: "Éducation",
-      status: "Réalisé",
-      summary: "Plateforme pour l'éducation : parcours, contenus et accès.",
-      body: "Une plateforme éducative construite pour organiser les parcours, les contenus et les accès.",
-    },
-    "quzz-plus": {
-      sector: "Web et mobile",
-      status: "En développement",
-      summary: "Application de quiz, en cours de construction, sur le web et sur mobile.",
-      body: "Le site est consultable. La documentation de l'API est publique. Le produit continue d'être développé.",
-    },
+    sdmi: { status: "En ligne" },
+    "forum-des-territoires": { status: "En ligne" },
   },
   team: {
     ad: { role: "Directeur et responsable technique, full stack web et mobile." },
-    kn: { role: "UI/UX." },
+    kn: { role: "Product designer, UI/UX." },
     bn: { role: "UI/UX." },
-    bd: { role: "Graphisme et vidéo." },
-    aw: { role: "Front-end." },
-    fd: { role: "DevOps et cybersécurité." },
+    mn: { role: "Développeur full stack, IoT, DevOps, cloud." },
+    aw: { role: "Développeuse front-end, intégratrice de solutions web." },
+    fd: { role: "Ingénieure réseaux et télécommunications, DevOps, cloud, DevSecOps, cybersécurité." },
+    an: { role: "Community manager, account manager." },
+    kt: { role: "Développeuse web, product owner." },
   },
   training: {
     line: "On ne vous forme pas",
@@ -290,7 +284,7 @@ export const fr: Dictionary = {
     online: "En ligne",
     offersTitle: "Deux formations. Ce n'est pas le même public.",
     offersLede:
-      "Les deux se font en ligne. L'une est offerte aux clients après la livraison. L'autre, Code4ALL, est à bas prix, pour les jeunes.",
+      "Les deux se font en ligne. L'une est offerte aux clients après la livraison. L'autre, Code4ALL, c'est Academy KahfiSN, pour les jeunes.",
     see: "Voir cette formation",
     methodTitle: "Comment se passe Code4ALL.",
     methodLede:
@@ -353,18 +347,21 @@ export const fr: Dictionary = {
     code4all: {
       kicker: "Jeunes",
       title: "Code4ALL",
-      mark: "À bas prix",
+      mark: "Academy KahfiSN",
       markLabel: "en ligne",
       summary:
         "Pour les jeunes qui veulent se former au numérique : toutes les branches, surtout le web, le mobile, le cloud et la cybersécurité, et l'usage de l'intelligence artificielle.",
-      body: "Code4ALL n'est pas la formation client. C'est un programme pour les jeunes, payant et à bas prix, entièrement en ligne. Il couvre le numérique, avec un accent sur le développement web et mobile, le cloud et la cybersécurité. L'intelligence artificielle y est un outil : on apprend à s'en servir, pas à refaire ce qu'elle fait déjà mieux.",
+      body: "Code4ALL n'est pas la formation client. C'est Academy KahfiSN, un programme pour les jeunes, entièrement en ligne. Il couvre le numérique, avec un accent sur le développement web et mobile, le cloud et la cybersécurité. L'intelligence artificielle y est un outil : on apprend à s'en servir, pas à refaire ce qu'elle fait déjà mieux.",
       branches: ["Développement web et mobile", "Cloud", "Cybersécurité", "Les autres branches du numérique", "Usage de l'intelligence artificielle"],
       points: [
         "Pour les jeunes",
-        "À bas prix",
+        "Academy KahfiSN",
         "Toutes les branches du numérique",
         "En ligne",
       ],
+      languagesLabel: "Langages les plus demandés en entreprise",
+      frameworksLabel: "Frameworks les plus utilisés",
+      devopsLabel: "Outils DevOps",
     },
     levelsTitle: "Ce qu'il faut savoir tenir en 2027.",
     levelsLede:
@@ -489,27 +486,54 @@ export const fr: Dictionary = {
     projects: {
       index: "Projets",
       title: "Deux projets, pas une galerie",
-      lede: "TAGGAT MA est réalisé. QUZZ+ est en développement.",
+      lede: "SDMI, le catalogue industriel. Forum des territoires, le site de l'édition 2027.",
     },
     formation: {
       index: "Formation",
       title: "Deux formations, en ligne.",
-      lede: "48 heures offertes après la livraison. Code4ALL, à bas prix, pour les jeunes.",
+      lede: "48 heures offertes après la livraison. Code4ALL, Academy KahfiSN, pour les jeunes.",
     },
     about: {
       index: "À propos",
       title: "Une équipe à Dakar",
       lede: "KAHFI SN conçoit et développe des logiciels sur mesure, puis reste pour la mise en ligne et la suite.",
+      body: "On écrit le besoin, on construit le logiciel, on reste là pour le faire évoluer. Conception, développement, image et production se tiennent dans le même atelier.",
+      remote: "Les échanges et une partie du travail se font aussi à distance.",
+      crafts: [
+        { title: "Conception", text: "Le besoin est écrit avant le code." },
+        { title: "Développement", text: "Sites, applications et plateformes." },
+        { title: "Image", text: "Graphisme et vidéo." },
+        { title: "Production", text: "La mise en ligne, puis la suite." },
+      ],
     },
     contact: {
       index: "Contact",
       title: "Écrire à KAHFI SN",
-      lede: "Décrivez le besoin, le contexte et le délai. Écrivez par e-mail ou sur WhatsApp.",
+      lede: "Décrivez le besoin, le contexte et le délai. Le message part par e-mail ou sur WhatsApp.",
+      form: {
+        name: "Nom",
+        email: "E-mail",
+        need: "Le besoin",
+        context: "Le contexte",
+        deadline: "Le délai",
+        namePlaceholder: "Votre nom",
+        emailPlaceholder: "vous@exemple.com",
+        needPlaceholder: "Ce que vous voulez faire fonctionner",
+        contextPlaceholder: "L'équipe, l'existant, le terrain",
+        deadlinePlaceholder: "Une date, ou une saison",
+        sendMail: "Envoyer par e-mail",
+        sendWhatsapp: "Envoyer sur WhatsApp",
+        note: "Rien n'est enregistré ici. Le bouton ouvre votre messagerie, ou WhatsApp, avec le texte déjà écrit.",
+        missing: "Indiquez le nom, l'e-mail et le besoin.",
+        invalidEmail: "Cet e-mail n'est pas valide.",
+        openedMail: "La messagerie s'ouvre avec le message.",
+        openedWhatsapp: "WhatsApp s'ouvre avec le message.",
+      },
     },
     faq: {
       index: "FAQ",
       title: "Avant le premier échange",
-      lede: "Quatre questions qui reviennent. Le reste se règle pendant le cadrage.",
+      lede: "Les questions qui reviennent. Le détail se règle pendant le cadrage.",
     },
     mentions: {
       index: "Légal",
@@ -526,25 +550,105 @@ export const fr: Dictionary = {
   },
   faq: [
     {
-      index: "01",
-      question: "Où travaillez-vous ?",
-      answer: "À Dakar. Les échanges et une partie du travail se font aussi à distance.",
+      label: "L'atelier",
+      items: [
+        {
+          index: "01",
+          question: "Où travaillez-vous ?",
+          answer: "À Dakar, au Sénégal. Les échanges et une partie du travail se font aussi à distance.",
+        },
+        {
+          index: "02",
+          question: "Depuis quand existe KAHFI SN ?",
+          answer: "Depuis 2025. L'atelier est à Dakar.",
+        },
+        {
+          index: "03",
+          question: "Qui compose l'équipe ?",
+          answer:
+            "Huit personnes : direction technique, design, développement web et mobile, DevOps, cloud, cybersécurité, community management. Les noms et les rôles sont sur la page À propos.",
+        },
+      ],
     },
     {
-      index: "02",
-      question: "Quels projets peut-on voir ?",
-      answer: "TAGGAT MA, plateforme d'éducation, et QUZZ+, web et mobile, encore en développement.",
+      label: "Le travail",
+      items: [
+        {
+          index: "04",
+          question: "Que construisez-vous ?",
+          answer:
+            "Des sites, des applications web et mobiles, des logiciels sur mesure, de l'e-commerce, de la digitalisation, de l'intelligence artificielle, de l'automatisation, des API et du cloud. Douze services sont décrits. On n'active que ceux qui correspondent au besoin.",
+        },
+        {
+          index: "05",
+          question: "Comment démarrer ?",
+          answer:
+            "Un message suffit : le besoin, le contexte, le délai. On revient avec un périmètre écrit. Le code vient ensuite.",
+        },
+        {
+          index: "06",
+          question: "Publiez-vous des prix ?",
+          answer:
+            "Non. Il n'y a pas de grille sur ce site. Le prix dépend du périmètre, et le périmètre s'écrit avant le code.",
+        },
+        {
+          index: "07",
+          question: "Que se passe-t-il après la livraison ?",
+          answer:
+            "On reste pour la mise en ligne et la suite. Les clients ont 48 heures de séances offertes, en ligne, pour apprendre à utiliser la solution. Un nouveau développement est une autre demande.",
+        },
+        {
+          index: "08",
+          question: "Comment intervenez-vous sur l'intelligence artificielle ?",
+          answer:
+            "Sur un projet, on choisit un geste précis, branché sur vos documents ou vos données. Une personne garde la décision. On ne pose pas un assistant général.",
+        },
+      ],
     },
     {
-      index: "03",
-      question: "Comment démarrer ?",
-      answer: "Un message avec le besoin, le contexte et le délai. On revient avec un périmètre écrit.",
+      label: "Les projets",
+      items: [
+        {
+          index: "09",
+          question: "Quels projets peut-on voir ?",
+          answer:
+            "Deux, déjà en ligne. SDMI : un catalogue de robinetterie et de fournitures industrielles, avec stock à Dakar. Forum des territoires : le site de la 3e édition, à Bruxelles, du 9 au 12 juin 2027.",
+        },
+      ],
     },
     {
-      index: "04",
-      question: "La formation est-elle au programme ?",
-      answer:
-        "Oui, et ce sont deux formations, toutes les deux en ligne. 48 heures offertes aux clients après la livraison, pour utiliser la solution. Code4ALL, à bas prix, pour les jeunes.",
+      label: "La formation",
+      items: [
+        {
+          index: "10",
+          question: "Quelles formations proposez-vous ?",
+          answer:
+            "Deux, et les deux sont en ligne. Après une livraison, 48 heures de séances sont offertes aux clients pour utiliser la solution. Pour les jeunes, Code4ALL, c'est Academy KahfiSN.",
+        },
+        {
+          index: "11",
+          question: "À qui s'adresse Code4ALL ?",
+          answer:
+            "Aux jeunes qui veulent se former au numérique : web, mobile, cloud, cybersécurité, et l'usage de l'intelligence artificielle. Les niveaux sont débutant, junior et mid. On ne forme pas pour refaire ce que l'IA fait déjà mieux.",
+        },
+      ],
+    },
+    {
+      label: "Le contact",
+      items: [
+        {
+          index: "12",
+          question: "Comment vous écrire ?",
+          answer:
+            "Par e-mail, kahficontact1010@gmail.com, ou sur WhatsApp, +221 77 298 01 05. Ce site existe en français et en anglais.",
+        },
+        {
+          index: "13",
+          question: "Que deviennent les messages ?",
+          answer:
+            "Ils servent à vous répondre. Nous ne les vendons pas. Le formulaire n'enregistre rien sur ce site : il ouvre l'e-mail ou WhatsApp. Pas de traceur publicitaire.",
+        },
+      ],
     },
   ],
   mentions: [
@@ -565,6 +669,9 @@ export const fr: Dictionary = {
       label: "Messages",
       text: "Un e-mail ou un message WhatsApp sert à vous répondre. Nous ne vendons pas ces échanges.",
     },
-    { label: "Formulaire", text: "Aucun formulaire n'enregistre de données pour l'instant." },
+    {
+      label: "Formulaire",
+      text: "Le formulaire de contact n'enregistre rien sur ce site. Il ouvre votre messagerie, ou WhatsApp, avec le message adressé à KAHFI SN.",
+    },
   ],
 };

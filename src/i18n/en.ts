@@ -51,6 +51,7 @@ export const en: Dictionary = {
     clientsLabel: "What we can show",
     showcases: [
       {
+        slug: "sdmi",
         name: "SDMI",
         text: "An online catalogue of valves and industrial supplies, with stock in Dakar.",
         href: "https://sdmi-eta.vercel.app/en",
@@ -67,6 +68,7 @@ export const en: Dictionary = {
         ],
       },
       {
+        slug: "forum-des-territoires",
         name: "Forum des territoires",
         text: "The site of the 3rd edition, in Brussels, 9–12 June 2027.",
         href: "https://forumdesterritoires.com/",
@@ -98,7 +100,7 @@ export const en: Dictionary = {
       { value: "2025", label: "Founded" },
       { value: "Dakar", label: "Studio" },
       { value: "2", label: "Projects shown" },
-      { value: "6", label: "People" },
+      { value: "8", label: "People" },
     ],
     buildLabel: "The build",
     buildTitle: "From the first screen to the live service.",
@@ -237,12 +239,12 @@ export const en: Dictionary = {
     formation: {
       title: "Training",
       summary: "48 h included to use the delivered solution. Code4ALL, online, for young people.",
-      body: "Two kinds of training, both online. For a company or a small business that ordered a solution: 48 hours of included sessions after delivery, to learn how to use it. For young people: Code4ALL, low-cost, on digital work, especially web, mobile, cloud, and cybersecurity, and on using artificial intelligence.",
+      body: "Two kinds of training, both online. For a company or a small business that ordered a solution: 48 hours of included sessions after delivery, to learn how to use it. For young people: Code4ALL, Academy KahfiSN, on digital work, especially web, mobile, cloud, and cybersecurity, and on using artificial intelligence.",
       imageAlt: "A workshop: one person presenting a diagram to a team around a table.",
       points: [
         "48 h included for clients, after delivery",
         "Learning to use the solution",
-        "Code4ALL, low-cost, for young people",
+        "Code4ALL, Academy KahfiSN, for young people",
         "All of it happens online",
         "Enough to carry the everyday gestures without us",
       ],
@@ -261,26 +263,18 @@ export const en: Dictionary = {
     },
   },
   projects: {
-    "taggat-ma": {
-      sector: "Education",
-      status: "Shipped",
-      summary: "An education platform: paths, content, and access.",
-      body: "An education platform built to organise learning paths, content, and access.",
-    },
-    "quzz-plus": {
-      sector: "Web and mobile",
-      status: "In development",
-      summary: "A quiz application, still being built, on the web and on mobile.",
-      body: "The site can be visited. The API documentation is public. The product is still being developed.",
-    },
+    sdmi: { status: "Live" },
+    "forum-des-territoires": { status: "Live" },
   },
   team: {
     ad: { role: "Director and technical lead, full-stack web and mobile." },
-    kn: { role: "UI/UX." },
+    kn: { role: "Product designer, UI/UX." },
     bn: { role: "UI/UX." },
-    bd: { role: "Graphic design and video." },
-    aw: { role: "Front-end." },
-    fd: { role: "DevOps and cybersecurity." },
+    mn: { role: "Full-stack developer, IoT, DevOps, and cloud." },
+    aw: { role: "Front-end developer, web solutions integrator." },
+    fd: { role: "Network and telecommunications engineer, DevOps, cloud, DevSecOps, and cybersecurity." },
+    an: { role: "Community manager and account manager." },
+    kt: { role: "Web developer, product owner." },
   },
   training: {
     line: "We do not train you",
@@ -288,7 +282,7 @@ export const en: Dictionary = {
     online: "Online",
     offersTitle: "Two kinds of training. Not the same audience.",
     offersLede:
-      "Both happen online. One is included for clients after delivery. The other, Code4ALL, is low-cost, for young people.",
+      "Both happen online. One is included for clients after delivery. The other, Code4ALL, is Academy KahfiSN, for young people.",
     see: "See this training",
     methodTitle: "How Code4ALL goes.",
     methodLede: "Five steps, online. The level is what the person can show, not a title.",
@@ -350,11 +344,11 @@ export const en: Dictionary = {
     code4all: {
       kicker: "Young people",
       title: "Code4ALL",
-      mark: "Low cost",
+      mark: "Academy KahfiSN",
       markLabel: "online",
       summary:
         "For young people who want to train in digital work: every branch, especially web, mobile, cloud, and cybersecurity, and how to use artificial intelligence.",
-      body: "Code4ALL is not the client training. It is a program for young people, paid and low-cost, entirely online. It covers digital work, with an emphasis on web and mobile development, cloud, and cybersecurity. Artificial intelligence is a tool there: you learn to use it, not to redo what it already does better.",
+      body: "Code4ALL is not the client training. It is Academy KahfiSN, a program for young people, entirely online. It covers digital work, with an emphasis on web and mobile development, cloud, and cybersecurity. Artificial intelligence is a tool there: you learn to use it, not to redo what it already does better.",
       branches: [
         "Web and mobile development",
         "Cloud",
@@ -362,7 +356,10 @@ export const en: Dictionary = {
         "The other branches of digital work",
         "Using artificial intelligence",
       ],
-      points: ["For young people", "Low cost", "Every branch of digital work", "Online"],
+      points: ["For young people", "Academy KahfiSN", "Every branch of digital work", "Online"],
+      languagesLabel: "Languages most in demand at companies",
+      frameworksLabel: "Frameworks most used",
+      devopsLabel: "DevOps tools",
     },
     levelsTitle: "What you need to be able to hold in 2027.",
     levelsLede:
@@ -486,27 +483,54 @@ export const en: Dictionary = {
     projects: {
       index: "Projects",
       title: "Two projects, not a gallery",
-      lede: "TAGGAT MA is shipped. QUZZ+ is in development.",
+      lede: "SDMI, the industrial catalogue. Forum des territoires, the site of the 2027 edition.",
     },
     formation: {
       index: "Training",
       title: "Two kinds of training, online.",
-      lede: "48 hours included after delivery. Code4ALL, low-cost, for young people.",
+      lede: "48 hours included after delivery. Code4ALL, Academy KahfiSN, for young people.",
     },
     about: {
       index: "About",
       title: "A team in Dakar",
       lede: "KAHFI SN designs and builds custom software, then stays for launch and what comes after.",
+      body: "We write the need, we build the software, and we stay to help it evolve. Design, development, image, and production sit in the same studio.",
+      remote: "Conversations and part of the work also happen remotely.",
+      crafts: [
+        { title: "Design", text: "The need is written before the code." },
+        { title: "Development", text: "Websites, applications, and platforms." },
+        { title: "Image", text: "Graphic design and video." },
+        { title: "Production", text: "Launch, and what comes after." },
+      ],
     },
     contact: {
       index: "Contact",
       title: "Write to KAHFI SN",
-      lede: "Describe the need, the context, and the deadline. Write by email or on WhatsApp.",
+      lede: "Describe the need, the context, and the deadline. The message leaves by email or on WhatsApp.",
+      form: {
+        name: "Name",
+        email: "Email",
+        need: "The need",
+        context: "The context",
+        deadline: "The deadline",
+        namePlaceholder: "Your name",
+        emailPlaceholder: "you@example.com",
+        needPlaceholder: "What you need to make work",
+        contextPlaceholder: "The team, what already exists, the setting",
+        deadlinePlaceholder: "A date, or a season",
+        sendMail: "Send by email",
+        sendWhatsapp: "Send on WhatsApp",
+        note: "Nothing is stored here. The button opens your mail app, or WhatsApp, with the text already written.",
+        missing: "Add your name, email, and the need.",
+        invalidEmail: "This email is not valid.",
+        openedMail: "Your mail app opens with the message.",
+        openedWhatsapp: "WhatsApp opens with the message.",
+      },
     },
     faq: {
       index: "FAQ",
       title: "Before the first conversation",
-      lede: "Four questions that come back. The rest is settled while we scope the work.",
+      lede: "The questions that come back. The detail is settled while we scope the work.",
     },
     mentions: {
       index: "Legal",
@@ -523,25 +547,105 @@ export const en: Dictionary = {
   },
   faq: [
     {
-      index: "01",
-      question: "Where do you work?",
-      answer: "In Dakar. Conversations and part of the work also happen remotely.",
+      label: "The studio",
+      items: [
+        {
+          index: "01",
+          question: "Where do you work?",
+          answer: "In Dakar, Senegal. Conversations and part of the work also happen remotely.",
+        },
+        {
+          index: "02",
+          question: "Since when has KAHFI SN existed?",
+          answer: "Since 2025. The studio is in Dakar.",
+        },
+        {
+          index: "03",
+          question: "Who does the work?",
+          answer:
+            "Eight people: technical direction, design, web and mobile development, DevOps, cloud, cybersecurity, and community management. Names and roles are on the About page.",
+        },
+      ],
     },
     {
-      index: "02",
-      question: "Which projects can we see?",
-      answer: "TAGGAT MA, an education platform, and QUZZ+, web and mobile, still in development.",
+      label: "The work",
+      items: [
+        {
+          index: "04",
+          question: "What do you build?",
+          answer:
+            "Websites, web and mobile applications, custom software, e-commerce, digitalisation, artificial intelligence, automation, APIs, and cloud. Twelve services are described. We only use the ones that match the need.",
+        },
+        {
+          index: "05",
+          question: "How do we start?",
+          answer:
+            "One message is enough: the need, the context, the deadline. We come back with a written scope. The code comes after.",
+        },
+        {
+          index: "06",
+          question: "Do you publish prices?",
+          answer:
+            "No. There is no price list on this site. The price follows the scope, and the scope is written before the code.",
+        },
+        {
+          index: "07",
+          question: "What happens after delivery?",
+          answer:
+            "We stay for launch and what comes after. Clients get 48 hours of sessions, included and online, to learn how to use the solution. A new development is a separate request.",
+        },
+        {
+          index: "08",
+          question: "How do you work with artificial intelligence?",
+          answer:
+            "On a project, we pick one precise task, connected to your documents or your data. A person keeps the decision. We do not drop in a general assistant.",
+        },
+      ],
     },
     {
-      index: "03",
-      question: "How do we start?",
-      answer: "A message with the need, the context, and the deadline. We come back with a written scope.",
+      label: "The projects",
+      items: [
+        {
+          index: "09",
+          question: "Which projects can we see?",
+          answer:
+            "Two, already live. SDMI: a catalogue of valves and industrial supplies, with stock in Dakar. Forum des territoires: the site of the 3rd edition, in Brussels, 9–12 June 2027.",
+        },
+      ],
     },
     {
-      index: "04",
-      question: "Is training part of the work?",
-      answer:
-        "Yes, and they are two kinds of training, both online. 48 hours included for clients after delivery, to use the solution. Code4ALL, low-cost, for young people.",
+      label: "Training",
+      items: [
+        {
+          index: "10",
+          question: "What training do you offer?",
+          answer:
+            "Two kinds, and both are online. After a delivery, 48 hours of sessions are included for clients, to use the solution. For young people, Code4ALL is Academy KahfiSN.",
+        },
+        {
+          index: "11",
+          question: "Who is Code4ALL for?",
+          answer:
+            "Young people who want to train in digital work: web, mobile, cloud, cybersecurity, and the use of artificial intelligence. The levels are beginner, junior, and mid. We do not train you to redo what an AI already does better.",
+        },
+      ],
+    },
+    {
+      label: "Contact",
+      items: [
+        {
+          index: "12",
+          question: "How do we write to you?",
+          answer:
+            "By email, kahficontact1010@gmail.com, or on WhatsApp, +221 77 298 01 05. This site is in French and in English.",
+        },
+        {
+          index: "13",
+          question: "What happens to the messages?",
+          answer:
+            "They are used to reply to you. We do not sell them. The form stores nothing on this site: it opens email or WhatsApp. No advertising trackers.",
+        },
+      ],
     },
   ],
   mentions: [
@@ -562,6 +666,9 @@ export const en: Dictionary = {
       label: "Messages",
       text: "An email or a WhatsApp message is used to reply to you. We do not sell those exchanges.",
     },
-    { label: "Form", text: "No form stores data yet." },
+    {
+      label: "Form",
+      text: "The contact form stores nothing on this site. It opens your mail app, or WhatsApp, with the message addressed to KAHFI SN.",
+    },
   ],
 };

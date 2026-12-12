@@ -20,29 +20,19 @@ export const trainingCatalog = [
 ] as const;
 
 export const projectCatalog = [
-  {
-    slug: "taggat-ma",
-    index: "01",
-    stack: ["Laravel", "Angular", "MySQL", "Redis", "Vue.js", "Swagger"],
-    image: "/images/atelier.jpg",
-  },
-  {
-    slug: "quzz-plus",
-    index: "02",
-    stack: [] as string[],
-    image: "/images/systeme.jpg",
-    url: "https://quizzp.com",
-    docsUrl: "https://api.quizzp.com/api/docs",
-  },
+  { slug: "sdmi", index: "01", stack: [] as string[] },
+  { slug: "forum-des-territoires", index: "02", stack: [] as string[] },
 ] as const;
 
 export const teamCatalog = [
   { id: "ad", initials: "AD", name: "Abdou Aziz Diop" },
   { id: "kn", initials: "KN", name: "Khalifa Babacar Ngirane" },
   { id: "bn", initials: "BN", name: "Birame Ndiaye" },
-  { id: "bd", initials: "BD", name: "Babacar Diaw" },
+  { id: "mn", initials: "MN", name: "Mouhamad Ndour" },
   { id: "aw", initials: "AW", name: "Awa Ndione Wade" },
   { id: "fd", initials: "FD", name: "Fatou Bintou Diallo" },
+  { id: "an", initials: "AN", name: "Astou Ndoye Dia" },
+  { id: "kt", initials: "KT", name: "Khadiata Thiam" },
 ] as const;
 
 export type ServiceSlug = (typeof serviceCatalog)[number]["slug"];
