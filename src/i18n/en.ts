@@ -58,6 +58,7 @@ export const en: Dictionary = {
         logo: "/images/logo-2.svg",
         alt: "SDMI, Senegalese distributor of industrial supplies",
         plate: "teal",
+        published: true,
         sector: "Industrial catalogue",
         body: "SDMI distributes valves and industrial supplies from Dakar. The site opens the catalogue: valves, piping, flanges, fire protection. You search by family, diameter, pressure, and material, then prepare a quote request.",
         points: [
@@ -75,6 +76,7 @@ export const en: Dictionary = {
         logo: "/images/Logo Forum 1.png",
         alt: "Forum des territoires",
         plate: "ink",
+        published: true,
         sector: "Event",
         body: "The site presents the Forum des territoires, between Africa and Europe. The 2027 edition is in Brussels, from 9 to 12 June. It carries the programme, the four parts of the meeting, and registration.",
         points: [
@@ -82,6 +84,24 @@ export const en: Dictionary = {
           "Conferences, masterclasses, immersion, and the gala",
           "Registration from the site",
           "Pages in several languages",
+        ],
+      },
+      {
+        slug: "jang",
+        name: "Jâng",
+        text: "Learners and teachers meet, talk, then schedule a session, online or in person.",
+        href: "",
+        logo: "/images/LogoOfficiel.png",
+        alt: "Jâng, learn. connect. grow.",
+        plate: "field",
+        published: false,
+        sector: "Learning",
+        body: "Jâng is a meeting place for learners and teachers. You choose a role when you register. You then look through profiles, you talk, and you schedule a session, online or in person. The fields stay open: studies, languages, sport, nature, making, and craft. The line of the project: learn. connect. grow.",
+        points: [
+          "Two roles at sign-up: learner or teacher",
+          "Profiles to look through",
+          "A conversation between the two",
+          "A session scheduled online or in person",
         ],
       },
     ],
@@ -238,13 +258,13 @@ export const en: Dictionary = {
     },
     formation: {
       title: "Training",
-      summary: "48 h included to use the delivered solution. Code4ALL, online, for young people.",
-      body: "Two kinds of training, both online. For a company or a small business that ordered a solution: 48 hours of included sessions after delivery, to learn how to use it. For young people: Code4ALL, Academy KahfiSN, on digital work, especially web, mobile, cloud, and cybersecurity, and on using artificial intelligence.",
+      summary: "48 h included for company, small-business, and NGO clients, to use the delivered solution. Code4ALL for the learner.",
+      body: "For a company, a small business, or an NGO that ordered a solution: 48 hours of included sessions after delivery, to learn how to use it. For the learner: Code4ALL, Academy KahfiSN, on digital work, especially web, mobile, cloud, and cybersecurity, and on using artificial intelligence.",
       imageAlt: "A workshop: one person presenting a diagram to a team around a table.",
       points: [
-        "48 h included for clients, after delivery",
+        "48 h included for company, small-business, and NGO clients",
         "Learning to use the solution",
-        "Code4ALL, Academy KahfiSN, for young people",
+        "Code4ALL, Academy KahfiSN, for the learner",
         "All of it happens online",
         "Enough to carry the everyday gestures without us",
       ],
@@ -265,6 +285,7 @@ export const en: Dictionary = {
   projects: {
     sdmi: { status: "Live" },
     "forum-des-territoires": { status: "Live" },
+    jang: { status: "In progress" },
   },
   team: {
     ad: { role: "Director and technical lead, full-stack web and mobile." },
@@ -280,9 +301,9 @@ export const en: Dictionary = {
     line: "We do not train you",
     lineRest: "to do what an AI can do, and do better than you.",
     online: "Online",
-    offersTitle: "Two kinds of training. Not the same audience.",
+    offersTitle: "Not the same audience.",
     offersLede:
-      "Both happen online. One is included for clients after delivery. The other, Code4ALL, is Academy KahfiSN, for young people.",
+      "Companies, small businesses, and NGO clients get 48 hours of sessions, included, after delivery, to use the solution. For the learner, Code4ALL is Academy KahfiSN.",
     see: "See this training",
     methodTitle: "How Code4ALL goes.",
     methodLede: "Five steps, online. The level is what the person can show, not a title.",
@@ -309,15 +330,15 @@ export const en: Dictionary = {
       },
     ],
     client: {
-      kicker: "Companies and small businesses",
+      kicker: "Companies, small businesses, and NGOs",
       title: "After delivery",
       mark: "48 h",
       markLabel: "included",
       summary:
-        "For clients who ordered a solution. Once it is delivered, we teach them how to use it. The sessions are included.",
-      body: "This is not a programming course. It is for the company, the small business, or any team that ordered a solution from KAHFI SN. When the solution is delivered, 48 hours of sessions are included, online, so the people who use it know how.",
+        "Included for companies, small businesses, and NGOs that ordered a solution. After delivery, we teach them how to use it.",
+      body: "This is not a programming course. It is included for companies, small businesses, and NGOs that ordered a solution from KAHFI SN. When the solution is delivered, 48 hours of sessions are there so the people who use it know how.",
       points: [
-        "For clients, after delivery",
+        "Included for company, small-business, and NGO clients",
         "48 hours of sessions, included",
         "Learning to use the solution, not to rewrite it",
         "Online",
@@ -342,13 +363,13 @@ export const en: Dictionary = {
       ],
     },
     code4all: {
-      kicker: "Young people",
+      kicker: "Learner",
       title: "Code4ALL",
       mark: "Academy KahfiSN",
       markLabel: "online",
       summary:
-        "For young people who want to train in digital work: every branch, especially web, mobile, cloud, and cybersecurity, and how to use artificial intelligence.",
-      body: "Code4ALL is not the client training. It is Academy KahfiSN, a program for young people, entirely online. It covers digital work, with an emphasis on web and mobile development, cloud, and cybersecurity. Artificial intelligence is a tool there: you learn to use it, not to redo what it already does better.",
+        "For the learner who wants to train in digital work: every branch, especially web, mobile, cloud, and cybersecurity, and how to use artificial intelligence.",
+      body: "Code4ALL is not the client training. It is Academy KahfiSN, a program for the learner, entirely online. It covers digital work, with an emphasis on web and mobile development, cloud, and cybersecurity. Artificial intelligence is a tool there: you learn to use it, not to redo what it already does better.",
       branches: [
         "Web and mobile development",
         "Cloud",
@@ -356,7 +377,7 @@ export const en: Dictionary = {
         "The other branches of digital work",
         "Using artificial intelligence",
       ],
-      points: ["For young people", "Academy KahfiSN", "Every branch of digital work", "Online"],
+      points: ["For the learner", "Academy KahfiSN", "Every branch of digital work", "Online"],
       languagesLabel: "Languages most in demand at companies",
       frameworksLabel: "Frameworks most used",
       devopsLabel: "DevOps tools",
@@ -482,13 +503,13 @@ export const en: Dictionary = {
     },
     projects: {
       index: "Projects",
-      title: "Two projects, not a gallery",
-      lede: "SDMI, the industrial catalogue. Forum des territoires, the site of the 2027 edition.",
+      title: "Three projects, one still in progress",
+      lede: "SDMI and Forum des territoires are live. Jâng, where learners and teachers meet, is in progress.",
     },
     formation: {
       index: "Training",
-      title: "Two kinds of training, online.",
-      lede: "48 hours included after delivery. Code4ALL, Academy KahfiSN, for young people.",
+      title: "For clients, and for the learner.",
+      lede: "48 hours included for company, small-business, and NGO clients, after delivery. Code4ALL, Academy KahfiSN, for the learner.",
     },
     about: {
       index: "About",
@@ -592,7 +613,7 @@ export const en: Dictionary = {
           index: "07",
           question: "What happens after delivery?",
           answer:
-            "We stay for launch and what comes after. Clients get 48 hours of sessions, included and online, to learn how to use the solution. A new development is a separate request.",
+            "We stay for launch and what comes after. Companies, small businesses, and NGO clients get 48 hours of sessions, included and online, to learn how to use the solution. A new development is a separate request.",
         },
         {
           index: "08",
@@ -609,7 +630,7 @@ export const en: Dictionary = {
           index: "09",
           question: "Which projects can we see?",
           answer:
-            "Two, already live. SDMI: a catalogue of valves and industrial supplies, with stock in Dakar. Forum des territoires: the site of the 3rd edition, in Brussels, 9–12 June 2027.",
+            "Two are already live. SDMI: a catalogue of valves and industrial supplies, with stock in Dakar. Forum des territoires: the site of the 3rd edition, in Brussels, 9–12 June 2027. Jâng is in progress: learners and teachers meet, talk, then schedule a session, online or in person.",
         },
       ],
     },
@@ -620,13 +641,13 @@ export const en: Dictionary = {
           index: "10",
           question: "What training do you offer?",
           answer:
-            "Two kinds, and both are online. After a delivery, 48 hours of sessions are included for clients, to use the solution. For young people, Code4ALL is Academy KahfiSN.",
+            "After a delivery, 48 hours of sessions are included for companies, small businesses, and NGO clients, to use the solution. For the learner, Code4ALL is Academy KahfiSN.",
         },
         {
           index: "11",
           question: "Who is Code4ALL for?",
           answer:
-            "Young people who want to train in digital work: web, mobile, cloud, cybersecurity, and the use of artificial intelligence. The levels are beginner, junior, and mid. We do not train you to redo what an AI already does better.",
+            "The learner who wants to train in digital work: web, mobile, cloud, cybersecurity, and the use of artificial intelligence. The levels are beginner, junior, and mid. We do not train you to redo what an AI already does better.",
         },
       ],
     },

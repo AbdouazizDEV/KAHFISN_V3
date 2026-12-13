@@ -67,7 +67,8 @@ export type Dictionary = {
       href: string;
       logo: string;
       alt: string;
-      plate: "teal" | "ink";
+      plate: "teal" | "ink" | "field";
+      published: boolean;
       sector: string;
       body: string;
       points: string[];

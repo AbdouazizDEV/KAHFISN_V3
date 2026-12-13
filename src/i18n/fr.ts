@@ -59,6 +59,7 @@ export const fr: Dictionary = {
         logo: "/images/logo-2.svg",
         alt: "SDMI, Sénégalaise de distribution de matériels industriels",
         plate: "teal",
+        published: true,
         sector: "Catalogue industriel",
         body: "SDMI distribue de la robinetterie et des fournitures industrielles depuis Dakar. Le site ouvre le catalogue : vannes, tuyauteries, brides, protection incendie. On y cherche par famille, diamètre, pression et matière, puis on prépare une demande de devis.",
         points: [
@@ -76,6 +77,7 @@ export const fr: Dictionary = {
         logo: "/images/Logo Forum 1.png",
         alt: "Forum des territoires",
         plate: "ink",
+        published: true,
         sector: "Événement",
         body: "Le site présente le Forum des territoires, entre l'Afrique et l'Europe. L'édition 2027 se tient à Bruxelles, du 9 au 12 juin. On y trouve le programme, les quatre temps de la rencontre, et l'inscription.",
         points: [
@@ -83,6 +85,24 @@ export const fr: Dictionary = {
           "Conférences, masterclass, immersion et gala",
           "Inscription depuis le site",
           "Pages en plusieurs langues",
+        ],
+      },
+      {
+        slug: "jang",
+        name: "Jâng",
+        text: "Apprenants et enseignants se rencontrent, échangent, puis programment une session, en ligne ou en présentiel.",
+        href: "",
+        logo: "/images/LogoOfficiel.png",
+        alt: "Jâng, learn. connect. grow.",
+        plate: "field",
+        published: false,
+        sector: "Apprentissage",
+        body: "Jâng est une plateforme de rencontre entre apprenants et enseignants. À l'inscription, on choisit un rôle. On découvre ensuite des profils, on échange, puis on programme une session, en ligne ou en présentiel. Les domaines restent ouverts : études, langues, sport, nature, création, savoir-faire. La ligne du projet : learn. connect. grow.",
+        points: [
+          "Deux rôles à l'inscription : apprenant ou enseignant",
+          "Découverte des profils",
+          "Un échange entre les deux",
+          "Une session programmée, en ligne ou en présentiel",
         ],
       },
     ],
@@ -240,13 +260,13 @@ export const fr: Dictionary = {
     },
     formation: {
       title: "Formation",
-      summary: "48 h offertes pour utiliser la solution livrée. Code4ALL, en ligne, pour les jeunes.",
-      body: "Deux formations, toutes les deux en ligne. Pour une entreprise ou une PME qui a commandé une solution : 48 heures de séances offertes après la livraison, pour apprendre à l'utiliser. Pour les jeunes : Code4ALL, Academy KahfiSN, sur le numérique, surtout le web, le mobile, le cloud et la cybersécurité, et pour utiliser l'intelligence artificielle.",
+      summary: "48 h offertes aux entreprises, PME et ONG clientes, pour utiliser la solution livrée. Code4ALL pour l'apprenant.",
+      body: "Pour une entreprise, une PME ou une ONG qui a commandé une solution : 48 heures de séances offertes après la livraison, pour apprendre à l'utiliser. Pour l'apprenant : Code4ALL, Academy KahfiSN, sur le numérique, surtout le web, le mobile, le cloud et la cybersécurité, et pour utiliser l'intelligence artificielle.",
       imageAlt: "Atelier : une personne présente un schéma à une équipe autour d'une table.",
       points: [
-        "48 h offertes aux clients, après la livraison",
+        "48 h offertes aux entreprises, PME et ONG clientes",
         "Apprendre à utiliser la solution",
-        "Code4ALL, Academy KahfiSN, pour les jeunes",
+        "Code4ALL, Academy KahfiSN, pour l'apprenant",
         "Tout se fait en ligne",
         "De quoi continuer les gestes courants sans nous",
       ],
@@ -267,6 +287,7 @@ export const fr: Dictionary = {
   projects: {
     sdmi: { status: "En ligne" },
     "forum-des-territoires": { status: "En ligne" },
+    jang: { status: "En cours" },
   },
   team: {
     ad: { role: "Directeur et responsable technique, full stack web et mobile." },
@@ -282,9 +303,9 @@ export const fr: Dictionary = {
     line: "On ne vous forme pas",
     lineRest: "pour faire ce que l'IA peut faire, et mieux que vous.",
     online: "En ligne",
-    offersTitle: "Deux formations. Ce n'est pas le même public.",
+    offersTitle: "Ce n'est pas le même public.",
     offersLede:
-      "Les deux se font en ligne. L'une est offerte aux clients après la livraison. L'autre, Code4ALL, c'est Academy KahfiSN, pour les jeunes.",
+      "Les entreprises, les PME et les ONG clientes ont 48 heures de séances offertes après la livraison, pour utiliser la solution. Pour l'apprenant, Code4ALL, c'est Academy KahfiSN.",
     see: "Voir cette formation",
     methodTitle: "Comment se passe Code4ALL.",
     methodLede:
@@ -312,15 +333,15 @@ export const fr: Dictionary = {
       },
     ],
     client: {
-      kicker: "Entreprises et PME",
+      kicker: "Entreprises, PME et ONG",
       title: "Après la livraison",
       mark: "48 h",
       markLabel: "offertes",
       summary:
-        "Pour les clients qui ont commandé une solution. Une fois livrée, on apprend à l'utiliser. Les séances sont incluses.",
-      body: "Cette formation n'est pas un cours de programmation. Elle s'adresse à l'entreprise, à la PME, ou à toute équipe qui a commandé une solution chez KAHFI SN. Quand la solution est livrée, 48 heures de séances sont offertes, en ligne, pour que les personnes qui s'en servent sachent l'utiliser.",
+        "Offerte aux entreprises, PME et ONG qui ont commandé une solution. Après la livraison, on apprend à l'utiliser.",
+      body: "Cette formation n'est pas un cours de programmation. Elle est offerte aux entreprises, aux PME et aux ONG qui ont commandé une solution chez KAHFI SN. Quand la solution est livrée, 48 heures de séances servent à ce que les personnes qui s'en servent sachent l'utiliser.",
       points: [
-        "Réservée aux clients, après la livraison",
+        "Offerte aux entreprises, PME et ONG clientes",
         "48 heures de séances, offertes",
         "Apprendre à utiliser la solution, pas à la réécrire",
         "En ligne",
@@ -345,16 +366,16 @@ export const fr: Dictionary = {
       ],
     },
     code4all: {
-      kicker: "Jeunes",
+      kicker: "Apprenant",
       title: "Code4ALL",
       mark: "Academy KahfiSN",
       markLabel: "en ligne",
       summary:
-        "Pour les jeunes qui veulent se former au numérique : toutes les branches, surtout le web, le mobile, le cloud et la cybersécurité, et l'usage de l'intelligence artificielle.",
-      body: "Code4ALL n'est pas la formation client. C'est Academy KahfiSN, un programme pour les jeunes, entièrement en ligne. Il couvre le numérique, avec un accent sur le développement web et mobile, le cloud et la cybersécurité. L'intelligence artificielle y est un outil : on apprend à s'en servir, pas à refaire ce qu'elle fait déjà mieux.",
+        "Pour l'apprenant qui veut se former au numérique : toutes les branches, surtout le web, le mobile, le cloud et la cybersécurité, et l'usage de l'intelligence artificielle.",
+      body: "Code4ALL n'est pas la formation client. C'est Academy KahfiSN, un programme pour l'apprenant, entièrement en ligne. Il couvre le numérique, avec un accent sur le développement web et mobile, le cloud et la cybersécurité. L'intelligence artificielle y est un outil : on apprend à s'en servir, pas à refaire ce qu'elle fait déjà mieux.",
       branches: ["Développement web et mobile", "Cloud", "Cybersécurité", "Les autres branches du numérique", "Usage de l'intelligence artificielle"],
       points: [
-        "Pour les jeunes",
+        "Pour l'apprenant",
         "Academy KahfiSN",
         "Toutes les branches du numérique",
         "En ligne",
@@ -485,13 +506,13 @@ export const fr: Dictionary = {
     },
     projects: {
       index: "Projets",
-      title: "Deux projets, pas une galerie",
-      lede: "SDMI, le catalogue industriel. Forum des territoires, le site de l'édition 2027.",
+      title: "Trois projets, dont un en cours",
+      lede: "SDMI et le Forum des territoires sont en ligne. Jâng, la rencontre entre apprenants et enseignants, est en cours.",
     },
     formation: {
       index: "Formation",
-      title: "Deux formations, en ligne.",
-      lede: "48 heures offertes après la livraison. Code4ALL, Academy KahfiSN, pour les jeunes.",
+      title: "Pour les clients, et pour l'apprenant.",
+      lede: "48 heures offertes aux entreprises, PME et ONG clientes, après la livraison. Code4ALL, Academy KahfiSN, pour l'apprenant.",
     },
     about: {
       index: "À propos",
@@ -595,7 +616,7 @@ export const fr: Dictionary = {
           index: "07",
           question: "Que se passe-t-il après la livraison ?",
           answer:
-            "On reste pour la mise en ligne et la suite. Les clients ont 48 heures de séances offertes, en ligne, pour apprendre à utiliser la solution. Un nouveau développement est une autre demande.",
+            "On reste pour la mise en ligne et la suite. Les entreprises, les PME et les ONG clientes ont 48 heures de séances offertes, en ligne, pour apprendre à utiliser la solution. Un nouveau développement est une autre demande.",
         },
         {
           index: "08",
@@ -612,7 +633,7 @@ export const fr: Dictionary = {
           index: "09",
           question: "Quels projets peut-on voir ?",
           answer:
-            "Deux, déjà en ligne. SDMI : un catalogue de robinetterie et de fournitures industrielles, avec stock à Dakar. Forum des territoires : le site de la 3e édition, à Bruxelles, du 9 au 12 juin 2027.",
+            "Deux sont déjà en ligne. SDMI : un catalogue de robinetterie et de fournitures industrielles, avec stock à Dakar. Forum des territoires : le site de la 3e édition, à Bruxelles, du 9 au 12 juin 2027. Jâng est en cours : apprenants et enseignants se rencontrent, échangent, puis programment une session, en ligne ou en présentiel.",
         },
       ],
     },
@@ -623,13 +644,13 @@ export const fr: Dictionary = {
           index: "10",
           question: "Quelles formations proposez-vous ?",
           answer:
-            "Deux, et les deux sont en ligne. Après une livraison, 48 heures de séances sont offertes aux clients pour utiliser la solution. Pour les jeunes, Code4ALL, c'est Academy KahfiSN.",
+            "Après une livraison, 48 heures de séances sont offertes aux entreprises, aux PME et aux ONG clientes, pour utiliser la solution. Pour l'apprenant, Code4ALL, c'est Academy KahfiSN.",
         },
         {
           index: "11",
           question: "À qui s'adresse Code4ALL ?",
           answer:
-            "Aux jeunes qui veulent se former au numérique : web, mobile, cloud, cybersécurité, et l'usage de l'intelligence artificielle. Les niveaux sont débutant, junior et mid. On ne forme pas pour refaire ce que l'IA fait déjà mieux.",
+            "À l'apprenant qui veut se former au numérique : web, mobile, cloud, cybersécurité, et l'usage de l'intelligence artificielle. Les niveaux sont débutant, junior et mid. On ne forme pas pour refaire ce que l'IA fait déjà mieux.",
         },
       ],
     },

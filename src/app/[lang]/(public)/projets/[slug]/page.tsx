@@ -47,14 +47,16 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/projets
             className={
               project.plate === "ink"
                 ? "flex h-44 items-center justify-center border border-ink-line bg-ink px-6 md:h-56"
-                : "flex h-44 items-center justify-center bg-teal px-8 md:h-56"
+                : project.plate === "field"
+                  ? "flex h-44 items-center justify-center border border-ink-line bg-white px-8 md:h-56"
+                  : "flex h-44 items-center justify-center bg-teal px-8 md:h-56"
             }
           >
             <img
               src={project.logo}
               alt={project.imageAlt}
               className={
-                project.plate === "ink"
+                project.plate === "ink" || project.plate === "field"
                   ? "h-auto w-full max-w-sm object-contain"
                   : "h-14 w-full max-w-md object-contain"
               }
@@ -92,9 +94,11 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/projets
             ) : null}
           </dl>
           <div className="mt-8 flex flex-col items-start gap-3">
-            <Button href={project.url} variant="accent">
-              {dict.home.storyAction}
-            </Button>
+            {project.url ? (
+              <Button href={project.url} variant="accent">
+                {dict.home.storyAction}
+              </Button>
+            ) : null}
             <Button href={localizePath(locale, "/contact")} variant="ghost">
               {dict.ui.talk}
             </Button>

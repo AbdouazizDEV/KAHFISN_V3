@@ -14,7 +14,7 @@ export function ProjectList({
     summary: string;
     stack: readonly string[];
     logo: string;
-    plate: "teal" | "ink";
+    plate: "teal" | "ink" | "field";
     imageAlt: string;
     url: string;
   }[];
@@ -29,7 +29,9 @@ export function ProjectList({
             className={
               project.plate === "ink"
                 ? "flex h-52 items-center justify-center bg-ink px-6 md:h-full md:min-h-80"
-                : "flex h-52 items-center justify-center bg-teal px-10 md:h-full md:min-h-80"
+                : project.plate === "field"
+                  ? "flex h-52 items-center justify-center bg-white px-8 md:h-full md:min-h-80"
+                  : "flex h-52 items-center justify-center bg-teal px-10 md:h-full md:min-h-80"
             }
           >
             <img
@@ -38,7 +40,9 @@ export function ProjectList({
               className={
                 project.plate === "ink"
                   ? "h-auto w-full max-w-md object-contain"
-                  : "h-16 w-full max-w-lg object-contain"
+                  : project.plate === "field"
+                    ? "h-auto w-full max-w-md object-contain"
+                    : "h-16 w-full max-w-lg object-contain"
               }
             />
           </span>
@@ -61,9 +65,11 @@ export function ProjectList({
               <Button href={project.href} variant="accent">
                 {read}
               </Button>
-              <Button href={project.url} variant="line">
-                {open}
-              </Button>
+              {project.url ? (
+                <Button href={project.url} variant="line">
+                  {open}
+                </Button>
+              ) : null}
             </div>
           </div>
         );

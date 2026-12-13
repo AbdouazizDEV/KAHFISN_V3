@@ -20,8 +20,9 @@ export const trainingCatalog = [
 ] as const;
 
 export const projectCatalog = [
-  { slug: "sdmi", index: "01", stack: [] as string[] },
-  { slug: "forum-des-territoires", index: "02", stack: [] as string[] },
+  { slug: "jang", index: "01", stack: [] as string[] },
+  { slug: "sdmi", index: "02", stack: [] as string[] },
+  { slug: "forum-des-territoires", index: "03", stack: [] as string[] },
 ] as const;
 
 export const teamCatalog = [

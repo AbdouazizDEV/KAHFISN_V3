@@ -13,7 +13,7 @@ export function Landing({ locale, dict }: { locale: Locale; dict: Dictionary }) 
     (slug) => services.find((service) => service.slug === slug)!,
   );
   const stories = [
-    ...dict.home.showcases.map((item) => ({
+    ...dict.home.showcases.filter((item) => item.published).map((item) => ({
       href: item.href,
       external: true,
       title: item.name,
@@ -75,7 +75,7 @@ export function Landing({ locale, dict }: { locale: Locale; dict: Dictionary }) 
             {dict.home.clientsLabel}
           </p>
           <ul className="mt-8 grid gap-6 md:grid-cols-2">
-            {dict.home.showcases.map((item) => (
+            {dict.home.showcases.filter((item) => item.published).map((item) => (
               <li key={item.href}>
                 <a
                   href={item.href}

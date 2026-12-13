@@ -38,7 +38,7 @@ export default async function SolutionsPage({ params }: PageProps<"/[lang]/solut
       </section>
 
       <Container className="grid gap-10 py-14 md:py-20">
-        {dict.home.showcases.map((item, index) => {
+        {dict.home.showcases.filter((item) => item.published).map((item, index) => {
           const crop = item.plate === "ink";
           const logo = (
             <span

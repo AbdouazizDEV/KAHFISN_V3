@@ -38,7 +38,7 @@ export type PresentedProject = {
   title: string;
   href: string;
   logo: string;
-  plate: "teal" | "ink";
+  plate: "teal" | "ink" | "field";
   stack: readonly string[];
   sector: string;
   status: string;
