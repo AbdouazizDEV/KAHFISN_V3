@@ -85,7 +85,7 @@ export const mentions = [
   },
   {
     label: "Hébergement",
-    text: "La vitrine actuelle kahfisn.netlify.app est hébergée par Netlify. L'hébergeur de cette version sera confirmé à la mise en production.",
+    text: "Le site public https://kahfisn.vercel.app est hébergé par Vercel, Inc.",
   },
 ] as const;
 
@@ -100,6 +100,6 @@ export const privacy = [
   },
   {
     label: "Formulaire",
-    text: "Aucun formulaire n'enregistre de données pour l'instant.",
+    text: "Le formulaire de contact n'enregistre rien sur ce site. Il ouvre la messagerie ou WhatsApp.",
   },
 ] as const;

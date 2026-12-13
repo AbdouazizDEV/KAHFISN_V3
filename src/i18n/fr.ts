@@ -559,12 +559,12 @@ export const fr: Dictionary = {
     mentions: {
       index: "Légal",
       title: "Mentions légales",
-      lede: "Qui édite ce site, et comment nous joindre.",
+      lede: "L'éditeur, le directeur de la publication, l'hébergeur, et ce qui appartient à ce site.",
     },
     privacy: {
       index: "Légal",
       title: "Confidentialité",
-      lede: "Ce que ce site fait de vos messages, et ce qu'il ne collecte pas.",
+      lede: "Quelles données passent par ce site, pourquoi, et comment les faire rectifier.",
     },
     teamTitle: "Équipe",
     teamLede: "Conception, développement, image et mise en production.",
@@ -675,24 +675,94 @@ export const fr: Dictionary = {
   mentions: [
     {
       label: "Éditeur",
-      text: "KAHFI SN. Conception et développement de logiciels. Dakar, Sénégal.",
+      paragraphs: [
+        "KAHFI SN conçoit et développe des sites, des applications et des plateformes, à Dakar, au Sénégal.",
+        "L'adresse publiée sur ce site est Dakar, Sénégal. E-mail : kahficontact1010@gmail.com. Téléphone et WhatsApp : +221 77 298 01 05.",
+      ],
     },
-    { label: "Contact", text: "kahficontact1010@gmail.com · +221 77 298 01 05" },
-    { label: "Publication", text: "Abdou Aziz Diop." },
+    {
+      label: "Directeur de la publication",
+      paragraphs: ["Abdou Aziz Diop, directeur de KAHFI SN."],
+    },
     {
       label: "Hébergement",
-      text: "La vitrine actuelle kahfisn.netlify.app est hébergée par Netlify. L'hébergeur de cette version sera confirmé à la mise en production.",
+      paragraphs: [
+        "Le site public https://kahfisn.vercel.app est hébergé par Vercel, Inc. Les pages sont servies depuis cette adresse.",
+      ],
+    },
+    {
+      label: "Propriété",
+      paragraphs: [
+        "Les textes, le logo KAHFI SN et les images de ce site appartiennent à KAHFI SN, sauf indication contraire.",
+        "Les sites des projets cités, notamment SDMI et le Forum des territoires, restent édités par leurs responsables. Un lien vers ces sites ne transfère pas leurs contenus à KAHFI SN.",
+      ],
+    },
+    {
+      label: "Liens",
+      paragraphs: [
+        "WhatsApp, la messagerie et LinkedIn sont des services extérieurs. En les ouvrant, on quitte ce site. Leurs conditions leur appartiennent.",
+      ],
     },
   ],
   privacy: [
-    { label: "Traceurs", text: "Ce site n'utilise pas de traceur publicitaire." },
     {
-      label: "Messages",
-      text: "Un e-mail ou un message WhatsApp sert à vous répondre. Nous ne vendons pas ces échanges.",
+      label: "Responsable",
+      paragraphs: [
+        "KAHFI SN, à Dakar, au Sénégal, est responsable des données traitées pour répondre aux messages.",
+        "Pour une question sur ces données : kahficontact1010@gmail.com.",
+      ],
+    },
+    {
+      label: "Cadre",
+      paragraphs: [
+        "Le traitement suit la loi sénégalaise n° 2008-12 du 25 janvier 2008 relative à la protection des données à caractère personnel.",
+        "L'autorité de contrôle est la Commission de Protection des Données Personnelles (CDP), https://www.cdp.sn.",
+      ],
     },
     {
       label: "Formulaire",
-      text: "Le formulaire de contact n'enregistre rien sur ce site. Il ouvre votre messagerie, ou WhatsApp, avec le message adressé à KAHFI SN.",
+      paragraphs: [
+        "Le formulaire de contact n'enregistre rien sur ce site. Le bouton ouvre la messagerie ou WhatsApp, avec le nom, l'e-mail, le besoin, le contexte et le délai déjà écrits.",
+        "Quand le message est envoyé, KAHFI SN le reçoit pour répondre. Ces informations ne sont pas vendues et ne servent pas à de la publicité.",
+      ],
+    },
+    {
+      label: "Autres messages",
+      paragraphs: [
+        "Un e-mail, un message WhatsApp ou un message LinkedIn adressé à KAHFI SN sert au même usage : répondre, puis suivre la demande s'il y a un dossier.",
+      ],
+    },
+    {
+      label: "Ce qui n'est pas fait",
+      paragraphs: [
+        "Ce site ne crée pas de compte. Il n'envoie pas de lettre d'information. Il ne dépose pas de traceur publicitaire. Il ne vend pas de données.",
+      ],
+    },
+    {
+      label: "Journaux de l'hébergeur",
+      paragraphs: [
+        "Vercel peut conserver des données techniques de connexion, nécessaires pour afficher les pages : adresse IP, type de navigateur, heure de la visite.",
+        "Ces journaux ne sont pas utilisés par KAHFI SN pour de la publicité. La politique de Vercel est publiée sur https://vercel.com/legal/privacy-policy.",
+      ],
+    },
+    {
+      label: "Polices",
+      paragraphs: [
+        "Les polices de caractères sont servies avec le site. Le navigateur ne les charge pas depuis un service publicitaire.",
+      ],
+    },
+    {
+      label: "Durée",
+      paragraphs: [
+        "Un message est conservé le temps de répondre. S'il ouvre un dossier, il est conservé le temps de ce dossier.",
+      ],
+    },
+    {
+      label: "Droits",
+      paragraphs: [
+        "On peut demander l'accès aux données, leur rectification, ou s'opposer à leur utilisation, en écrivant à kahficontact1010@gmail.com.",
+        "On peut aussi saisir la Commission de Protection des Données Personnelles.",
+      ],
     },
   ],
 };

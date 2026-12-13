@@ -556,12 +556,12 @@ export const en: Dictionary = {
     mentions: {
       index: "Legal",
       title: "Legal notice",
-      lede: "Who publishes this site, and how to reach us.",
+      lede: "The publisher, the publication director, the host, and what belongs to this site.",
     },
     privacy: {
       index: "Legal",
       title: "Privacy",
-      lede: "What this site does with your messages, and what it does not collect.",
+      lede: "Which data passes through this site, why, and how to have it corrected.",
     },
     teamTitle: "Team",
     teamLede: "Design, development, image, and production.",
@@ -672,24 +672,94 @@ export const en: Dictionary = {
   mentions: [
     {
       label: "Publisher",
-      text: "KAHFI SN. Software design and development. Dakar, Senegal.",
+      paragraphs: [
+        "KAHFI SN designs and builds websites, applications, and platforms in Dakar, Senegal.",
+        "The address published on this site is Dakar, Senegal. Email: kahficontact1010@gmail.com. Phone and WhatsApp: +221 77 298 01 05.",
+      ],
     },
-    { label: "Contact", text: "kahficontact1010@gmail.com · +221 77 298 01 05" },
-    { label: "Publication", text: "Abdou Aziz Diop." },
+    {
+      label: "Publication director",
+      paragraphs: ["Abdou Aziz Diop, director of KAHFI SN."],
+    },
     {
       label: "Hosting",
-      text: "The current public site kahfisn.netlify.app is hosted by Netlify. The host of this version will be confirmed at launch.",
+      paragraphs: [
+        "The public site https://kahfisn.vercel.app is hosted by Vercel, Inc. The pages are served from that address.",
+      ],
+    },
+    {
+      label: "Ownership",
+      paragraphs: [
+        "The text, the KAHFI SN logo, and the images on this site belong to KAHFI SN, unless stated otherwise.",
+        "The project sites mentioned here, including SDMI and Forum des territoires, stay published by their own teams. A link to those sites does not transfer their content to KAHFI SN.",
+      ],
+    },
+    {
+      label: "Links",
+      paragraphs: [
+        "WhatsApp, email, and LinkedIn are outside services. Opening them leaves this site. Their terms belong to them.",
+      ],
     },
   ],
   privacy: [
-    { label: "Trackers", text: "This site does not use advertising trackers." },
     {
-      label: "Messages",
-      text: "An email or a WhatsApp message is used to reply to you. We do not sell those exchanges.",
+      label: "Controller",
+      paragraphs: [
+        "KAHFI SN, in Dakar, Senegal, is responsible for the data processed in order to reply to messages.",
+        "For a question about this data: kahficontact1010@gmail.com.",
+      ],
+    },
+    {
+      label: "Framework",
+      paragraphs: [
+        "Processing follows Senegalese law n° 2008-12 of 25 January 2008 on the protection of personal data.",
+        "The supervisory authority is the Commission de Protection des Données Personnelles (CDP), https://www.cdp.sn.",
+      ],
     },
     {
       label: "Form",
-      text: "The contact form stores nothing on this site. It opens your mail app, or WhatsApp, with the message addressed to KAHFI SN.",
+      paragraphs: [
+        "The contact form stores nothing on this site. The button opens email or WhatsApp, with the name, email, need, context, and deadline already written.",
+        "Once the message is sent, KAHFI SN receives it in order to reply. This information is not sold and is not used for advertising.",
+      ],
+    },
+    {
+      label: "Other messages",
+      paragraphs: [
+        "An email, a WhatsApp message, or a LinkedIn message sent to KAHFI SN is used for the same purpose: to reply, then to follow the request if there is a file.",
+      ],
+    },
+    {
+      label: "What is not done",
+      paragraphs: [
+        "This site does not create an account. It does not send a newsletter. It does not set advertising trackers. It does not sell data.",
+      ],
+    },
+    {
+      label: "Host logs",
+      paragraphs: [
+        "Vercel may keep technical connection data needed to serve the pages: IP address, browser type, and time of the visit.",
+        "KAHFI SN does not use those logs for advertising. Vercel's policy is published at https://vercel.com/legal/privacy-policy.",
+      ],
+    },
+    {
+      label: "Typefaces",
+      paragraphs: [
+        "The typefaces are served with the site. The browser does not load them from an advertising service.",
+      ],
+    },
+    {
+      label: "How long",
+      paragraphs: [
+        "A message is kept for as long as it takes to reply. If it opens a file, it is kept for the life of that file.",
+      ],
+    },
+    {
+      label: "Rights",
+      paragraphs: [
+        "You can ask for access to the data, for a correction, or to object to its use, by writing to kahficontact1010@gmail.com.",
+        "You can also refer the matter to the Commission de Protection des Données Personnelles.",
+      ],
     },
   ],
 };

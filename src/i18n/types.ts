@@ -183,6 +183,6 @@ export type Dictionary = {
     label: string;
     items: { index: string; question: string; answer: string }[];
   }[];
-  mentions: { label: string; text: string }[];
-  privacy: { label: string; text: string }[];
+  mentions: { label: string; paragraphs: string[] }[];
+  privacy: { label: string; paragraphs: string[] }[];
 };
