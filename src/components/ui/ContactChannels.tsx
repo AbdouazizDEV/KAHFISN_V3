@@ -1,11 +1,12 @@
 import type { IconType } from "react-icons";
 import { FaLinkedinIn } from "react-icons/fa6";
-import { SiGmail, SiWhatsapp } from "react-icons/si";
+import { MdEmail } from "react-icons/md";
+import { SiWhatsapp } from "react-icons/si";
 
-export type ContactKind = "gmail" | "whatsapp" | "linkedin";
+export type ContactKind = "email" | "whatsapp" | "linkedin";
 
 const marks: Record<ContactKind, { Icon: IconType; color: string }> = {
-  gmail: { Icon: SiGmail, color: "#EA4335" },
+  email: { Icon: MdEmail, color: "#EA4335" },
   whatsapp: { Icon: SiWhatsapp, color: "#25D366" },
   linkedin: { Icon: FaLinkedinIn, color: "#0A66C2" },
 };
@@ -49,7 +50,7 @@ export function ContactChannels({
     href: string;
     external: boolean;
   }[] = [
-    { kind: "gmail", label: emailLabel, value: email, href: emailHref, external: false },
+    { kind: "email", label: emailLabel, value: email, href: emailHref, external: false },
     { kind: "whatsapp", label: whatsappLabel, value: phone, href: whatsappHref, external: true },
     { kind: "linkedin", label: linkedinLabel, value: linkedinValue, href: linkedinHref, external: true },
   ];

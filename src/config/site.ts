@@ -5,7 +5,7 @@ export const site = {
     "KAHFI SN conçoit et développe des sites, des applications et des plateformes sur mesure à Dakar.",
   url: "https://www.kahfisn.net",
   locale: "fr-SN",
-  email: "kahficontact1010@gmail.com",
+  email: "contact@kahfisn.net",
   phoneDisplay: "+221 77 298 01 05",
   whatsapp: "221772980105",
   address: {

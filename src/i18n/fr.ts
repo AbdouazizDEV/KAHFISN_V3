@@ -661,7 +661,7 @@ export const fr: Dictionary = {
           index: "12",
           question: "Comment vous écrire ?",
           answer:
-            "Par e-mail, kahficontact1010@gmail.com, ou sur WhatsApp, +221 77 298 01 05. Ce site existe en français et en anglais.",
+            "Par e-mail, contact@kahfisn.net, ou sur WhatsApp, +221 77 298 01 05. Ce site existe en français et en anglais.",
         },
         {
           index: "13",
@@ -677,7 +677,7 @@ export const fr: Dictionary = {
       label: "Éditeur",
       paragraphs: [
         "KAHFI SN conçoit et développe des sites, des applications et des plateformes, à Dakar, au Sénégal.",
-        "L'adresse publiée sur ce site est Dakar, Sénégal. E-mail : kahficontact1010@gmail.com. Téléphone et WhatsApp : +221 77 298 01 05.",
+        "L'adresse publiée sur ce site est Dakar, Sénégal. E-mail : contact@kahfisn.net. Téléphone et WhatsApp : +221 77 298 01 05.",
       ],
     },
     {
@@ -709,7 +709,7 @@ export const fr: Dictionary = {
       label: "Responsable",
       paragraphs: [
         "KAHFI SN, à Dakar, au Sénégal, est responsable des données traitées pour répondre aux messages.",
-        "Pour une question sur ces données : kahficontact1010@gmail.com.",
+        "Pour une question sur ces données : contact@kahfisn.net.",
       ],
     },
     {
@@ -760,7 +760,7 @@ export const fr: Dictionary = {
     {
       label: "Droits",
       paragraphs: [
-        "On peut demander l'accès aux données, leur rectification, ou s'opposer à leur utilisation, en écrivant à kahficontact1010@gmail.com.",
+        "On peut demander l'accès aux données, leur rectification, ou s'opposer à leur utilisation, en écrivant à contact@kahfisn.net.",
         "On peut aussi saisir la Commission de Protection des Données Personnelles.",
       ],
     },

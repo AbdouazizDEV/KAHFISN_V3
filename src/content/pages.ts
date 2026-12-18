@@ -77,7 +77,7 @@ export const mentions = [
   },
   {
     label: "Contact",
-    text: "kahficontact1010@gmail.com · +221 77 298 01 05",
+    text: "contact@kahfisn.net · +221 77 298 01 05",
   },
   {
     label: "Publication",

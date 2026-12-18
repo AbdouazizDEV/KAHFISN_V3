@@ -658,7 +658,7 @@ export const en: Dictionary = {
           index: "12",
           question: "How do we write to you?",
           answer:
-            "By email, kahficontact1010@gmail.com, or on WhatsApp, +221 77 298 01 05. This site is in French and in English.",
+            "By email, contact@kahfisn.net, or on WhatsApp, +221 77 298 01 05. This site is in French and in English.",
         },
         {
           index: "13",
@@ -674,7 +674,7 @@ export const en: Dictionary = {
       label: "Publisher",
       paragraphs: [
         "KAHFI SN designs and builds websites, applications, and platforms in Dakar, Senegal.",
-        "The address published on this site is Dakar, Senegal. Email: kahficontact1010@gmail.com. Phone and WhatsApp: +221 77 298 01 05.",
+        "The address published on this site is Dakar, Senegal. Email: contact@kahfisn.net. Phone and WhatsApp: +221 77 298 01 05.",
       ],
     },
     {
@@ -706,7 +706,7 @@ export const en: Dictionary = {
       label: "Controller",
       paragraphs: [
         "KAHFI SN, in Dakar, Senegal, is responsible for the data processed in order to reply to messages.",
-        "For a question about this data: kahficontact1010@gmail.com.",
+        "For a question about this data: contact@kahfisn.net.",
       ],
     },
     {
@@ -757,7 +757,7 @@ export const en: Dictionary = {
     {
       label: "Rights",
       paragraphs: [
-        "You can ask for access to the data, for a correction, or to object to its use, by writing to kahficontact1010@gmail.com.",
+        "You can ask for access to the data, for a correction, or to object to its use, by writing to contact@kahfisn.net.",
         "You can also refer the matter to the Commission de Protection des Données Personnelles.",
       ],
     },

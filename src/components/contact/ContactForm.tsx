@@ -137,7 +137,7 @@ export function ContactForm({
             className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-green px-4 text-sm font-medium text-ink transition-colors hover:bg-teal hover:text-paper"
           >
             <span className="flex size-6 items-center justify-center rounded-full bg-paper">
-              <ContactIcon kind="gmail" className="size-3.5" />
+              <ContactIcon kind="email" className="size-3.5" />
             </span>
             {copy.sendMail}
           </button>
