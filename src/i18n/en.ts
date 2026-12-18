@@ -684,7 +684,7 @@ export const en: Dictionary = {
     {
       label: "Hosting",
       paragraphs: [
-        "The public site https://kahfisn.vercel.app is hosted by Vercel, Inc. The pages are served from that address.",
+        "The public site https://www.kahfisn.net is hosted by Vercel, Inc. The pages are served from that address.",
       ],
     },
     {

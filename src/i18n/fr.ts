@@ -687,7 +687,7 @@ export const fr: Dictionary = {
     {
       label: "Hébergement",
       paragraphs: [
-        "Le site public https://kahfisn.vercel.app est hébergé par Vercel, Inc. Les pages sont servies depuis cette adresse.",
+        "Le site public https://www.kahfisn.net est hébergé par Vercel, Inc. Les pages sont servies depuis cette adresse.",
       ],
     },
     {

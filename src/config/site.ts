@@ -3,7 +3,7 @@ export const site = {
   slogan: "Transformons vos idées en solutions numériques.",
   description:
     "KAHFI SN conçoit et développe des sites, des applications et des plateformes sur mesure à Dakar.",
-  url: "https://kahfisn.vercel.app",
+  url: "https://www.kahfisn.net",
   locale: "fr-SN",
   email: "kahficontact1010@gmail.com",
   phoneDisplay: "+221 77 298 01 05",

@@ -85,7 +85,7 @@ export const mentions = [
   },
   {
     label: "Hébergement",
-    text: "Le site public https://kahfisn.vercel.app est hébergé par Vercel, Inc.",
+    text: "Le site public https://www.kahfisn.net est hébergé par Vercel, Inc.",
   },
 ] as const;
 
