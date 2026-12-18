@@ -7,12 +7,14 @@ import { devopsMarks, frameworkMarks, languageMarks } from "@/content/stack-mark
 import { presentLevels } from "@/content/present";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export async function generateMetadata({
   params,
 }: PageProps<"/[lang]/formation/code4all">): Promise<Metadata> {
-  const { dict } = await loadLocale(params);
-  return { title: dict.training.code4all.title, description: dict.training.code4all.summary };
+  const { locale, dict } = await loadLocale(params);
+  return {
+    alternates: pageAlternates(locale, "/formation/code4all"), title: dict.training.code4all.title, description: dict.training.code4all.summary };
 }
 
 export default async function Code4AllPage({ params }: PageProps<"/[lang]/formation/code4all">) {

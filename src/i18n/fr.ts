@@ -4,7 +4,7 @@ export const fr: Dictionary = {
   meta: {
     title: "KAHFI SN · Logiciels sur mesure à Dakar",
     description:
-      "KAHFI SN conçoit et développe des sites, des applications et des plateformes sur mesure à Dakar.",
+      "KAHFI SN conçoit et développe des sites web, des applications mobiles et des logiciels sur mesure à Dakar, du cadrage à la mise en ligne.",
     slogan: "Transformons vos idées en solutions numériques.",
   },
   ui: {

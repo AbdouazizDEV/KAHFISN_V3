@@ -7,6 +7,7 @@ import { trainingCatalog } from "@/content/catalog";
 import { presentLevel, presentLevels } from "@/content/present";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export function generateStaticParams() {
   return trainingCatalog.map((level) => ({ level: level.slug }));
@@ -21,7 +22,11 @@ export async function generateMetadata({
   const { level } = await params;
   const track = presentLevel(locale, level);
   if (!track) return { title: "Formation" };
-  return { title: track.title, description: track.summary };
+  return {
+    alternates: pageAlternates(locale, `/formation/${level}`),
+    title: track.title,
+    description: track.summary,
+  };
 }
 
 export default async function FormationLevelPage({

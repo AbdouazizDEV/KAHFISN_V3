@@ -6,10 +6,12 @@ import { ContactChannels } from "@/components/ui/ContactChannels";
 import { site, mailHref, whatsappHref } from "@/config/site";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/faq">): Promise<Metadata> {
-  const { dict } = await loadLocale(params);
-  return { title: dict.pages.faq.title, description: dict.pages.faq.lede };
+  const { locale, dict } = await loadLocale(params);
+  return {
+    alternates: pageAlternates(locale, "/faq"), title: dict.pages.faq.title, description: dict.pages.faq.lede };
 }
 
 export default async function FaqPage({ params }: PageProps<"/[lang]/faq">) {

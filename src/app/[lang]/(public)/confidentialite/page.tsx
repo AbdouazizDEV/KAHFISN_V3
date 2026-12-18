@@ -6,12 +6,14 @@ import { media } from "@/content/catalog";
 import { site, mailHref, whatsappHref } from "@/config/site";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export async function generateMetadata({
   params,
 }: PageProps<"/[lang]/confidentialite">): Promise<Metadata> {
-  const { dict } = await loadLocale(params);
-  return { title: dict.pages.privacy.title, description: dict.pages.privacy.lede };
+  const { locale, dict } = await loadLocale(params);
+  return {
+    alternates: pageAlternates(locale, "/confidentialite"), title: dict.pages.privacy.title, description: dict.pages.privacy.lede };
 }
 
 function RichText({ text }: { text: string }) {

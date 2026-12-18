@@ -4,10 +4,12 @@ import { ServiceList } from "@/components/home/ServiceList";
 import { media } from "@/content/catalog";
 import { presentServices } from "@/content/present";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/services">): Promise<Metadata> {
-  const { dict } = await loadLocale(params);
-  return { title: dict.pages.services.title, description: dict.pages.services.lede };
+  const { locale, dict } = await loadLocale(params);
+  return {
+    alternates: pageAlternates(locale, "/services"), title: dict.pages.services.title, description: dict.pages.services.lede };
 }
 
 export default async function ServicesPage({ params }: PageProps<"/[lang]/services">) {

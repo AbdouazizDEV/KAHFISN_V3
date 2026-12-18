@@ -8,10 +8,12 @@ import { ContactChannels } from "@/components/ui/ContactChannels";
 import { site, mailHref, whatsappHref } from "@/config/site";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/a-propos">): Promise<Metadata> {
-  const { dict } = await loadLocale(params);
-  return { title: dict.pages.about.title, description: dict.pages.about.lede };
+  const { locale, dict } = await loadLocale(params);
+  return {
+    alternates: pageAlternates(locale, "/a-propos"), title: dict.pages.about.title, description: dict.pages.about.lede };
 }
 
 export default async function AboutPage({ params }: PageProps<"/[lang]/a-propos">) {

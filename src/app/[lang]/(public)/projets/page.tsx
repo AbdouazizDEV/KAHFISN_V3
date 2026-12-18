@@ -6,10 +6,12 @@ import { media } from "@/content/catalog";
 import { presentProjects } from "@/content/present";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/projets">): Promise<Metadata> {
-  const { dict } = await loadLocale(params);
-  return { title: dict.pages.projects.title, description: dict.pages.projects.lede };
+  const { locale, dict } = await loadLocale(params);
+  return {
+    alternates: pageAlternates(locale, "/projets"), title: dict.pages.projects.title, description: dict.pages.projects.lede };
 }
 
 export default async function ProjectsPage({ params }: PageProps<"/[lang]/projets">) {

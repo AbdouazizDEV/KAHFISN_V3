@@ -5,10 +5,12 @@ import { media } from "@/content/catalog";
 import { ContactChannels } from "@/components/ui/ContactChannels";
 import { mailHref, site, whatsappHref } from "@/config/site";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/contact">): Promise<Metadata> {
-  const { dict } = await loadLocale(params);
-  return { title: dict.pages.contact.title, description: dict.pages.contact.lede };
+  const { locale, dict } = await loadLocale(params);
+  return {
+    alternates: pageAlternates(locale, "/contact"), title: dict.pages.contact.title, description: dict.pages.contact.lede };
 }
 
 export default async function ContactPage({ params }: PageProps<"/[lang]/contact">) {

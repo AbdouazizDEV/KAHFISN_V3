@@ -6,6 +6,7 @@ import { projectCatalog } from "@/content/catalog";
 import { presentProject } from "@/content/present";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export function generateStaticParams() {
   return projectCatalog.map((project) => ({ slug: project.slug }));
@@ -20,7 +21,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const project = presentProject(locale, slug);
   if (!project) return { title: "Projet" };
-  return { title: project.title, description: project.summary };
+  return {
+    alternates: pageAlternates(locale, `/projets/${slug}`),
+    title: project.title,
+    description: project.summary,
+  };
 }
 
 export default async function ProjectPage({ params }: PageProps<"/[lang]/projets/[slug]">) {

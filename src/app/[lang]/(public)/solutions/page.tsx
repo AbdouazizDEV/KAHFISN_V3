@@ -4,12 +4,14 @@ import { Button } from "@/components/ui/Button";
 import { media } from "@/content/catalog";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export async function generateMetadata({
   params,
 }: PageProps<"/[lang]/solutions">): Promise<Metadata> {
-  const { dict } = await loadLocale(params);
-  return { title: dict.pages.solutions.title, description: dict.pages.solutions.lede };
+  const { locale, dict } = await loadLocale(params);
+  return {
+    alternates: pageAlternates(locale, "/solutions"), title: dict.pages.solutions.title, description: dict.pages.solutions.lede };
 }
 
 export default async function SolutionsPage({ params }: PageProps<"/[lang]/solutions">) {

@@ -3,12 +3,14 @@ import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export async function generateMetadata({
   params,
 }: PageProps<"/[lang]/formation/clients">): Promise<Metadata> {
-  const { dict } = await loadLocale(params);
-  return { title: dict.training.client.title, description: dict.training.client.summary };
+  const { locale, dict } = await loadLocale(params);
+  return {
+    alternates: pageAlternates(locale, "/formation/clients"), title: dict.training.client.title, description: dict.training.client.summary };
 }
 
 export default async function ClientTrainingPage({ params }: PageProps<"/[lang]/formation/clients">) {

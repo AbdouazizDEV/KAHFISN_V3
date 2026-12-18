@@ -3,7 +3,8 @@ import type { Dictionary } from "@/i18n/types";
 export const en: Dictionary = {
   meta: {
     title: "KAHFI SN · Custom software in Dakar",
-    description: "KAHFI SN designs and builds custom websites, applications, and platforms in Dakar.",
+    description:
+      "KAHFI SN designs and builds custom websites, mobile applications and software in Dakar, from first brief to launch.",
     slogan: "We turn your ideas into digital solutions.",
   },
   ui: {

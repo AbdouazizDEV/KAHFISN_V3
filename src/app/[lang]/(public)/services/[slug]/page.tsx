@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/Button";
 import { presentService } from "@/content/present";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 import { serviceCatalog } from "@/content/catalog";
 
 export function generateStaticParams() {
@@ -21,7 +22,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const service = presentService(locale, slug);
   if (!service) return { title: "Service" };
-  return { title: service.title, description: service.summary };
+  return {
+    alternates: pageAlternates(locale, `/services/${slug}`),
+    title: service.title,
+    description: service.summary,
+  };
 }
 
 export default async function ServicePage({ params }: PageProps<"/[lang]/services/[slug]">) {

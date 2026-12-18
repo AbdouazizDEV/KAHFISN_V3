@@ -5,12 +5,14 @@ import { Button } from "@/components/ui/Button";
 import { presentLevels } from "@/content/present";
 import { localizePath } from "@/i18n/config";
 import { loadLocale } from "@/i18n/load";
+import { pageAlternates } from "@/config/site";
 
 export async function generateMetadata({
   params,
 }: PageProps<"/[lang]/formation">): Promise<Metadata> {
-  const { dict } = await loadLocale(params);
-  return { title: dict.pages.formation.title, description: dict.pages.formation.lede };
+  const { locale, dict } = await loadLocale(params);
+  return {
+    alternates: pageAlternates(locale, "/formation"), title: dict.pages.formation.title, description: dict.pages.formation.lede };
 }
 
 export default async function FormationPage({ params }: PageProps<"/[lang]/formation">) {
